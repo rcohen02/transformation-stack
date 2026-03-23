@@ -197,6 +197,34 @@ Where gstack encodes engineering and product thinking, KStack encodes CX transfo
 
 ## Changelog
 
+### Inspired Improvements (continued) — 2026-03-23
+
+`/journey-map` — Stage header blocks (timeframe, business goal, user need per stage, goal-experience tension); named insight cards per stage with sourced evidence; per-stage HMW questions embedded in each stage; linear vs. cyclical journey type; cycle-over-cycle post-resolution modeling. Inspired by real journey map structures (DIY consumer + Enterprise Pro).
+
+Full details: [CHANGELOG.md](CHANGELOG.md)
+
+---
+
+### Inspired Improvements — 2026-03-23
+
+Skills grounded in real-world data signals, inspired by production research workflows (web crawling, Google Trends, Reddit scraping, news monitoring, competitive benchmarking). Methodology improvements only — no API keys or implementation details.
+
+`/persona-build` — Explicit client audience research file intake; community verbatim emotional jobs; trigger event timing/seasonality; switch reasons from review data; Research Channels as a distinct dimension (where persona researches before deciding); WHERE THEY RESEARCH persona card section
+
+`/trend-scan` — Search/news/community data intake; community affinity in Social PESTLE; Multi-Source Confirmed vs. Analyst-Led signal validation; competitor adoption status in trend implications
+
+`/biz-context` — Digital signal data intake; unfiltered sentiment vs. formal NPS comparison; digital presence + competitive news velocity in Market Position; signal source column in summary table; three named cross-domain patterns (sentiment divergence, messaging-execution gap, multi-domain deterioration)
+
+Full details: [CHANGELOG.md](CHANGELOG.md)
+
+---
+
+### Post-Iteration 1 — 2026-03-23
+
+`/workshop-prep` — **Removed.** Focus narrowed to strategic intelligence, customer understanding, synthesis, and activation. KStack is now a 9-skill portfolio.
+
+---
+
 ### Iteration 1 — 2026-03-23
 
 First full skill-creator evaluation cycle. 20 test cases run across all 10 skills, graded, and improved.
@@ -220,8 +248,6 @@ First full skill-creator evaluation cycle. 20 test cases run across all 10 skill
 `/service-map` — Confidence column on failure points (Confirmed/Inferred/Hypothesised); frequency on handoffs; provisional blueprint option; journey map dependency flagging
 
 `/synthesize` — Theme overlap check; provisional theme marking for document output; purpose-tailored output (workshop/board paper/design team); minimum viable input guidance; time-dimension quality check
-
-`/workshop-prep` — Visible objective confirmation in output; time-calibration by session length (2hr/half-day/full-day/multi-day); post-session documentation plan section; one-executive-dials-in contingency
 
 `/biz-case` — "Why now" must connect to competitive/regulatory urgency; alternative comparison requirement; phased commitment option for high-uncertainty programs; CFO standalone test for executive summary
 

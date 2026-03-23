@@ -202,6 +202,42 @@ Where gstack encodes engineering and product thinking, KStack encodes CX transfo
 
 ---
 
+## Changelog
+
+### Iteration 1 — 2026-03-23
+
+First full skill-creator evaluation cycle. 20 test cases run across all 10 skills, graded, and improved.
+
+**All skills:**
+- Removed unsupported `allowed-tools` frontmatter attribute
+- Made descriptions pushier with explicit trigger contexts and proactive trigger conditions
+
+**Key improvements by skill:**
+
+`/trend-scan` — Scoring anchors for the 1–5 disruption scale; competitor context in intake; async check-in fallback; genericity test for implications; signal trigger quality guidance
+
+`/biz-context` — New "Unassessed" health rating; summary table before domain detail; Cross-Domain Pattern Check step; competitive intake question; measurable success criteria requirement; no-documents verbal intake path
+
+`/scan-blockers` — Severity rationale column in table; upstream-leverage definition for Where to Start; program history question; blocker compound-system callout; sparse-input hypothesis framing
+
+`/persona-build` — No-research refusal with three concrete paths; >40% assumed = data quality warning; motivational goals requirement; social jobs tension-probing; channel-behaviour vs. channel-preference distinction
+
+`/journey-map` — Absence-of-touchpoint instruction; emotion score examples and calibration note; decline/unhappy path requirement; mandatory stage check-in as hard gate; post-resolution implications section
+
+`/service-map` — Confidence column on failure points (Confirmed/Inferred/Hypothesised); frequency on handoffs; provisional blueprint option; journey map dependency flagging
+
+`/synthesize` — Theme overlap check; provisional theme marking for document output; purpose-tailored output (workshop/board paper/design team); minimum viable input guidance; time-dimension quality check
+
+`/workshop-prep` — Visible objective confirmation in output; time-calibration by session length (2hr/half-day/full-day/multi-day); post-session documentation plan section; one-executive-dials-in contingency
+
+`/biz-case` — "Why now" must connect to competitive/regulatory urgency; alternative comparison requirement; phased commitment option for high-uncertainty programs; CFO standalone test for executive summary
+
+`/prioritize` — Weight calibration guidance; enabling vs. delivering initiative handling; explicit 6-month test output; dependency contingency for large-system programs; team composition check section
+
+Full details: [CHANGELOG.md](CHANGELOG.md)
+
+---
+
 ## Contributing
 
 The skills improve with real usage. If you use KStack on a project and find a skill's output is off, or a step is missing, or a reference file needs updating — PRs are welcome.

@@ -1,5 +1,21 @@
 # KStack Changelog
 
+## Inspired Improvements (continued) — 2026-03-23
+
+### journey-map
+
+Improved using two real journey map JSONs as inspiration: a DIY consumer journey (non-professional homeowner, 7 phases) and an Enterprise Pro journey (fleet manager/contractor, 4 phases).
+
+- **Step 0 intake:** Added linear vs. cyclical journey question — cyclical journeys require explicit cycle-over-cycle modeling because post-resolution emotional state is the entry state for the next cycle
+- **Step 2 (Stage definition):** Stages now include timeframe (how long the stage lasts) and business goal (what the organization is trying to achieve) alongside the customer-perspective name. Timeframe shapes touchpoint design entirely — a "Weeks to Months" planning stage requires different interventions than a "Hours to Days" troubleshooting stage
+- **Step 2.5 (Stage check-in):** Now explicitly asks the user to flag stages where business goal and customer emotional state are in conflict — these goal-experience tensions are where the most important design work lives
+- **Step 3 (Per-stage header block):** Each stage now opens with a structured header before the touchpoint table: name / timeframe / business goal / customer entry state / **user need** (a synthesized statement of what the customer genuinely needs to succeed at this stage, functional not emotional) / goal-experience tension. User need field is directly brief-ready for product/service designers.
+- **Step 3.5 (Stage insight cards — new):** After each touchpoint table, 2-4 named behavioral observations with ALL-CAPS memorable title + details + sourced evidence. Evidence requires source attribution (Customer Interviews, Analytics, Benchmark — named). These are the workshop-sticky, presentation-quotable outputs the table doesn't produce. Includes per-stage HMW questions (2-4 per stage) embedded at the stage level, not just globally at the end — makes the map workshop-usable phase-by-phase.
+- **Section 5.5 (Post-resolution / cyclical):** Expanded to explicitly model cycle-over-cycle dynamics for cyclical journeys. Names whether the experience builds or erodes trust with each repetition, and identifies the cycle-seam re-engagement opportunity.
+- **Output format:** Updated to reflect the full stage output structure: header block → touchpoint table → insight cards → per-stage HMWs.
+
+---
+
 ## Inspired Improvements — 2026-03-23
 
 Analyzed production n8n workflows (web crawling, Google Trends, Reddit scraping, news monitoring, competitive benchmarking) as inspiration for grounding KStack skills in real-world data signals. No API keys, credentials, or implementation details were carried over — improvements are methodology only.

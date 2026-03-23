@@ -1,6 +1,6 @@
 # KStack Changelog
 
-## Web Search Integration — 2026-03-23
+## v1.6 — Live Data Integration (2026-03-23)
 
 Added web search and live data retrieval capabilities to three skills where public information meaningfully supplements what users provide. All web-sourced findings are labeled `[SOURCE: Web search — verify before presenting]` to maintain evidence discipline. Search is conditional — triggered only when the user has not provided the relevant data, not as a replacement for user-supplied materials.
 
@@ -28,7 +28,7 @@ Added web search and live data retrieval capabilities to three skills where publ
 
 ---
 
-## Inspired Improvements (continued, 3) — 2026-03-23
+## v1.5 — Interview Synthesis (2026-03-23)
 
 Inspired by n8n user interview analysis agent requirements document covering multi-interview synthesis methodology.
 
@@ -52,7 +52,7 @@ Inspired by n8n user interview analysis agent requirements document covering mul
 
 ---
 
-## Inspired Improvements (continued, 2) — 2026-03-23
+## v1.4 — Evidence Scaffolding (2026-03-23)
 
 ### All skills — What to Upload
 
@@ -97,7 +97,7 @@ Inspired by production user interview analysis workflows. Applied to all three s
 
 ---
 
-## Inspired Improvements (continued) — 2026-03-23
+## v1.3 — Journey Architecture (2026-03-23)
 
 ### journey-map
 
@@ -113,7 +113,7 @@ Improved using two real journey map JSONs as inspiration: a DIY consumer journey
 
 ---
 
-## Inspired Improvements — 2026-03-23
+## v1.2 — Signal Grounding (2026-03-23)
 
 Analyzed production n8n workflows (web crawling, Google Trends, Reddit scraping, news monitoring, competitive benchmarking) as inspiration for grounding KStack skills in real-world data signals. No API keys, credentials, or implementation details were carried over — improvements are methodology only.
 
@@ -144,7 +144,7 @@ Analyzed production n8n workflows (web crawling, Google Trends, Reddit scraping,
 
 ---
 
-## Post-Iteration 1 — 2026-03-23
+## v1.1 — Portfolio Refinement (2026-03-23)
 
 ### workshop-prep
 
@@ -153,7 +153,7 @@ Analyzed production n8n workflows (web crawling, Google Trends, Reddit scraping,
 
 ---
 
-## Iteration 1 — 2026-03-23
+## v1.0 — Initial Release (2026-03-23)
 
 ### Process
 Ran the full skill-creator evaluation cycle: 20 test cases (2 per skill) across all 10 skills, 6 parallel evaluation agents, grading notes per skill, improvements applied, reinstalled.

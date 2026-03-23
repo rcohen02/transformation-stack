@@ -1,0 +1,209 @@
+# KStack
+
+**A set of Claude Code slash-command skills for CX transformation and innovation work.**
+
+KStack gives you 10 expert cognitive modes — the way a senior service designer, organizational consultant, strategic synthesizer, or workshop facilitator actually thinks — as slash commands inside Claude Code. Instead of prompting a generic AI assistant, you invoke a specific expert perspective with a structured methodology, opinionated outputs, and the right questions at the right moments.
+
+Built for CX consultants, service designers, innovation leads, and anyone who runs CX transformation programs.
+
+---
+
+## What it does
+
+Most AI tools give you a chatbot. KStack gives you a workflow.
+
+Each skill encodes a real methodology: how an expert would actually approach the problem, what they'd look for, what questions they'd ask, and what a finished output looks like. Skills are designed to chain — the output of one becomes the input of the next.
+
+```
+PHASE 1: INTELLIGENCE          PHASE 2: CUSTOMER UNDERSTANDING
+  /trend-scan                    /persona-build
+  /biz-context                   /journey-map
+  /scan-blockers                 /service-map
+       │                               │
+       └──────────── both feed ────────┘
+                          │
+                    PHASE 3: SYNTHESIS
+                      /synthesize
+                          │
+                    PHASE 4: ACTIVATION
+                      /workshop-prep
+                      /biz-case
+                      /prioritize
+```
+
+---
+
+## The 10 skills
+
+| Skill | Expert mode | What you get |
+|---|---|---|
+| `/trend-scan` | Futurist + macro analyst | Trend radar across PESTLE + tech waves, scored for CX relevance, with specific CX implications and convergence zones |
+| `/biz-context` | Management consultant | Five-domain business diagnostic (revenue, customer metrics, ops, market position, org capability) + key tensions + strategic "so what" |
+| `/scan-blockers` | Organizational consultant | Full blocker map across 8 categories, rated by severity and addressability, with "where to start" and landmine warnings |
+| `/persona-build` | UX researcher + behavioral psychologist | Rich persona card with JTBD (functional, emotional, social), trigger events, anxieties, unmet needs — every claim tagged as evidenced or inferred |
+| `/journey-map` | Service designer | Stage-by-stage journey map with customer thought/feeling/emotion score per touchpoint, moments of truth, and top 5 opportunities |
+| `/service-map` | Service designer + operations consultant | 5-layer service blueprint (customer actions → frontstage → backstage → support processes → systems), failure point register, handoff risks |
+| `/synthesize` | Senior strategist | Affinity clusters with source attribution, tension map, ranked How Might We questions, burning platform, synthesis headline |
+| `/workshop-prep` | Design sprint facilitator | Full runsheet with timed agenda, selected activities, HMW questions specific to your research, materials checklist, pre-read brief |
+| `/biz-case` | Management consultant + financial analyst | 7-section executive business case (problem, solution, segment, value drivers, ROI, risks, roadmap) — every number tagged as data-backed, benchmarked, or assumption |
+| `/prioritize` | Portfolio strategist | Multi-criteria scoring (strategic alignment × customer impact × feasibility × time-to-value), portfolio quadrant view, sequencing recommendation, explicit deprioritization rationale |
+
+---
+
+## Installation
+
+**Requires:** [Claude Code](https://claude.ai/code) (the CLI)
+
+```bash
+git clone https://github.com/YOUR_USERNAME/KStack.git
+cd KStack
+./setup
+```
+
+The setup script symlinks all 10 skills into `~/.claude/skills/` so they're available as slash commands in any Claude Code session.
+
+**Then restart Claude Code** — the skills will appear in the slash command menu.
+
+---
+
+## How to use
+
+### Starting a new CX project
+
+For a new engagement, run Phase 1 first to build the strategic and organizational context:
+
+```
+/trend-scan       ← what's happening in the external environment?
+/biz-context      ← how is this business actually performing?
+/scan-blockers    ← what's blocking CX improvement internally and externally?
+```
+
+Each skill will ask you intake questions, then work through its methodology. You can paste documents, upload files, or describe context verbally.
+
+### Understanding the customer
+
+Run Phase 2 to build the customer picture:
+
+```
+/persona-build    ← who is this customer really?
+/journey-map      ← what does their experience actually feel like?
+/service-map      ← what's happening behind the scenes that creates that experience?
+```
+
+`/journey-map` is designed to consume the output of `/persona-build` — paste the persona card directly into the journey mapping session.
+
+### Synthesizing and activating
+
+Once you have Phase 1 + Phase 2 outputs, bring them together:
+
+```
+/synthesize       ← what does it all mean? what are the opportunities?
+```
+
+Then move to activation:
+
+```
+/workshop-prep    ← design a workshop using the synthesis outputs
+/biz-case         ← build a business case for a specific initiative
+/prioritize       ← score and sequence a portfolio of initiatives
+```
+
+### Chaining outputs
+
+All skill outputs are structured markdown. Paste the output of one skill directly into the next session — the receiving skill will read and work from it.
+
+Example chain:
+1. Run `/biz-context` → paste output into `/synthesize`
+2. Run `/journey-map` → paste output into `/synthesize`
+3. Run `/synthesize` → paste output into `/workshop-prep`
+4. Run `/workshop-prep` → have your session agenda ready
+
+---
+
+## What's inside each skill folder
+
+Some skills include companion reference files that the skill reads automatically during execution:
+
+| File | Used by | Contains |
+|---|---|---|
+| `scan-blockers/blocker-taxonomy.md` | `/scan-blockers` | 8-category taxonomy of 40+ CX blockers across internal and external dimensions |
+| `journey-map/touchpoint-taxonomy.md` | `/journey-map` | Full vocabulary of customer touchpoints organized by channel type |
+| `workshop-prep/activity-library.md` | `/workshop-prep` | 18 facilitation activities with instructions, timing, group size, and watch-outs |
+| `biz-case/value-driver-library.md` | `/biz-case` | 14 CX value drivers with mechanisms, metrics, impact ranges, and key assumptions |
+
+---
+
+## Design principles
+
+**Opinionated methodology, not generic prompting.**
+Each skill encodes a specific way of thinking — not just a task description. `/scan-blockers` doesn't just "find problems," it works through a structured taxonomy and rates every blocker on severity and addressability. `/biz-case` doesn't just "write a business case," it marks every value estimate as data-backed, benchmarked, or assumption.
+
+**Evidence discipline.**
+Skills are designed to distinguish between what's evidenced and what's inferred. `/persona-build` tags every claim. `/biz-case` marks every number. This is deliberate — the outputs are used in real stakeholder settings where credibility matters.
+
+**Mandatory stops at decision points.**
+Each skill pauses at key moments to check its work with you before proceeding. Stage definitions in `/journey-map`, theme clusters in `/synthesize`, scoring in `/prioritize` — the human stays in the loop at the decisions that matter.
+
+**Outputs designed for real work.**
+Every output is structured markdown designed to be copy-pasted directly into presentations, Notion pages, Word documents, or the next skill in the chain. Nothing needs reformatting.
+
+---
+
+## Project structure
+
+```
+KStack/
+├── README.md
+├── CLAUDE.md                           ← instructions for Claude Code
+├── package.json
+├── setup                               ← install script
+│
+├── trend-scan/
+│   └── SKILL.md
+├── biz-context/
+│   └── SKILL.md
+├── scan-blockers/
+│   ├── SKILL.md
+│   └── blocker-taxonomy.md             ← 8-category blocker taxonomy
+├── persona-build/
+│   └── SKILL.md
+├── journey-map/
+│   ├── SKILL.md
+│   └── touchpoint-taxonomy.md          ← full touchpoint vocabulary
+├── service-map/
+│   └── SKILL.md
+├── synthesize/
+│   └── SKILL.md
+├── workshop-prep/
+│   ├── SKILL.md
+│   └── activity-library.md             ← 18 facilitation activities
+├── biz-case/
+│   ├── SKILL.md
+│   └── value-driver-library.md         ← 14 CX value drivers
+└── prioritize/
+    └── SKILL.md
+```
+
+---
+
+## Requirements
+
+- [Claude Code](https://claude.ai/code) — the CLI that runs skills as slash commands
+- macOS or Linux (the setup script uses symlinks)
+- A Claude account (Pro or above recommended for longer skill sessions)
+
+---
+
+## Inspiration
+
+KStack was built in the spirit of [gstack](https://github.com/garrytan/gstack) — the idea that domain expertise can be encoded into slash commands that give you a specific cognitive mode on demand, rather than a blank-slate AI response.
+
+Where gstack encodes engineering and product thinking, KStack encodes CX transformation thinking: the way consultants, service designers, and facilitators actually work through these problems.
+
+---
+
+## Contributing
+
+The skills improve with real usage. If you use KStack on a project and find a skill's output is off, or a step is missing, or a reference file needs updating — PRs are welcome.
+
+The most valuable contributions are improvements to the reference files (`blocker-taxonomy.md`, `activity-library.md`, `value-driver-library.md`, `touchpoint-taxonomy.md`) based on real-world gaps.

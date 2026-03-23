@@ -53,6 +53,8 @@ PHASE 1: INTELLIGENCE          PHASE 2: CUSTOMER UNDERSTANDING
 
 **Requires:** [Claude Code](https://claude.ai/code) (the CLI)
 
+### Option A — Clone and run setup (recommended)
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/KStack.git
 cd KStack
@@ -62,6 +64,17 @@ cd KStack
 The setup script symlinks all 9 skills into `~/.claude/skills/` so they're available as slash commands in any Claude Code session.
 
 **Then restart Claude Code** — the skills will appear in the slash command menu.
+
+### Option B — Manual install (no git required)
+
+If you don't want to clone the repo, you can install skills one at a time:
+
+1. Open any skill's `SKILL.md` file on GitHub (e.g. `trend-scan/SKILL.md`)
+2. Copy the full file contents
+3. Open Claude Code and paste the contents into the chat
+4. Ask Claude: **"Please install this as a slash command skill"**
+
+Claude will save it to `~/.claude/skills/` and it will be available immediately as a slash command in that session. Repeat for each skill you want.
 
 ---
 

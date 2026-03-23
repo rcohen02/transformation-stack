@@ -1,10 +1,7 @@
 ---
 name: synthesize
 description: |
-  Synthesize research and analysis outputs into strategic insights, tensions, and prioritized opportunity areas. Takes outputs from any combination of trend-scan, biz-context, scan-blockers, journey-map, and service-map, then clusters findings into themes, names the tensions, frames How Might We opportunities, and identifies the burning platform. Use when you have gathered enough research and need to move from data to direction.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Synthesize research and analysis outputs into strategic insights, tensions, and prioritized opportunity areas. Takes outputs from any combination of trend-scan, biz-context, scan-blockers, journey-map, and service-map, then clusters findings into themes, names the tensions, frames How Might We opportunities, and identifies the burning platform. Use when you have gathered enough research and need to move from data to direction — even if only partial research exists. Trigger when a user has multiple pieces of research and needs to find the story across them, or when preparing for a workshop, leadership brief, or business case. Produces new knowledge from combining sources — not a summary of what was already said.
 ---
 
 # Synthesize
@@ -29,29 +26,44 @@ Ask the user:
 
 Read all provided materials thoroughly before proceeding.
 
+**Minimum viable inputs:** Synthesis works best with at least two distinct sources of evidence — customer experience data and business performance data. If you have only one source, flag this: "This synthesis draws from a single source type. The insights are valid but incomplete — I'd recommend supplementing with [missing source type] before using this in a leadership briefing or workshop design."
+
+**Tailor to stated purpose:** Use the stated purpose to shape which sections are most prominent in your output:
+- **Workshop brief:** Flag which HMW questions are strongest as ideation prompts. Note how Tensions can be used as constraint frames.
+- **Board paper:** Prioritize the Synthesis Headline and Burning Platform. These are the sections executives will actually read.
+- **Design team brief:** All sections. The Affinity Clusters and HMW questions are the primary working materials.
+
 ---
 
 ## Step 1: Affinity Clustering
 
 Cluster all raw findings from the inputs into **5-8 named themes**. A theme is a pattern — something that appears in multiple data points across multiple sources.
 
+**Important:** Synthesis means finding patterns and insights that were not already obvious when each source was read in isolation. Do not name themes after the source they came from (e.g., NOT "Journey Map Findings" or "Blocker Scan Themes"). Name themes after what is true across sources (e.g., "The moment of need is the moment of abandonment," "Complexity accumulates invisibly until it breaks," "Trust is earned slowly and lost immediately").
+
 For each theme:
-- Give it a clear, memorable name (not a label like "Theme 1" — a real name that captures what's true: e.g., "The moment of need is the moment of abandonment," "Complexity accumulates invisibly until it breaks," "Trust is earned slowly and lost immediately")
+- Give it a clear, memorable name that captures what's true — something a stakeholder would remember after the meeting
 - List the 3-6 most important pieces of evidence supporting this theme
 - Name the source(s) for each evidence point (e.g., "Journey map — billing dispute stage," "Blocker scan — technology fragmentation," "Trend scan — AI expectation gap")
+- Note what's **surprising or non-obvious** about this theme — if it's something everyone already knew, it's not synthesis
 
 ---
 
 ## Step 1.5: Mandatory Theme Check-In
 
-After clustering, stop and present the themes.
+After clustering, review the themes for overlap. **If two themes share more than two evidence points, merge them or reframe one to capture a genuinely distinct pattern.** Overlapping themes weaken the synthesis and confuse ideation sessions.
 
-Ask:
+Stop and present the themes:
+
 > "Here are the clusters I'm seeing across the research:
 > 1. [Theme name] — [one sentence description]
 > 2. [Theme name] — [one sentence description]
 > ...
 > Before I go deeper — do these themes reflect what you expected to see? Are there patterns you've observed that I've missed or that should be named differently?"
+
+**This is a mandatory pause. Do not proceed to tensions without theme confirmation.**
+
+If delivering in document format: mark themes as **PROVISIONAL** and include a clearly boxed note: "These themes are based on current inputs. Before using this synthesis in a workshop or leadership presentation, please review and confirm — or request adjustments." Do not present full synthesis as confirmed until check-in is complete.
 
 Wait for response and adjust themes before proceeding.
 
@@ -72,7 +84,9 @@ Bad tensions (too generic):
 - "Short-term vs. long-term thinking"
 - "Cost vs. quality"
 
-For each tension: name both sides, explain why each is true (with evidence), and describe what makes the conflict hard to resolve.
+**The genericity test:** If both sides of the tension could apply to any company in any industry, it's too generic. A real tension is specific to this organization's data — both sides should be traceable to evidence from the inputs.
+
+For each tension: name both sides, explain why each is true (with evidence), and describe what makes the conflict hard to resolve — the reason why just "choosing one side" doesn't work.
 
 ---
 
@@ -90,6 +104,10 @@ Good HMW examples:
 
 Rank all HMW questions by **strategic leverage** (High / Med / Low). Strategic leverage = how much resolving this would move the needle on the core business and customer outcomes.
 
+**High leverage:** Addresses a root cause that, if resolved, would make multiple other problems easier or disappear. Often connected to a burning platform insight.
+**Medium leverage:** Addresses an important pain point for a significant segment but doesn't unblock structural issues.
+**Low leverage:** Incremental improvement — worth doing but not a program focus.
+
 ---
 
 ## Step 4: Burning Platform
@@ -102,6 +120,8 @@ A burning platform insight:
 - Connects customer experience directly to business performance risk
 
 Format each as: **[Finding] + [Consequence of inaction] + [Time dimension]**
+
+**Quality check on time dimensions:** If asserting a specific timeframe (e.g., "within 12 months"), name the basis — whether it's a rate of change from the data, a competitor action timeline, or an acknowledged estimate. Unsupported timeframe claims get challenged in leadership briefings and undermine the entire synthesis.
 
 ---
 

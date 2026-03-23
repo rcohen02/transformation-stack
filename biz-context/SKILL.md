@@ -1,10 +1,7 @@
 ---
 name: biz-context
 description: |
-  Business performance and context analysis for CX projects. Diagnoses a company's health across five domains — revenue, customer metrics, operational health, market position, and org capability — then surfaces key tensions and the strategic implications for CX. Use before starting a CX transformation to understand the business context the work sits inside.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Business performance and context analysis for CX projects. Diagnoses a company's health across five domains — revenue, customer metrics, operational health, market position, and org capability — then surfaces key tensions and the strategic implications for CX. Use before starting a CX transformation, when building a business case, or whenever a user describes what a company is doing without making clear what pressure it's under. Trigger when users mention NPS, churn, cost-to-serve, competitive threats, or "the context behind this initiative." Refuses to produce flattering analysis — every health rating is grounded in evidence and data gaps are named explicitly.
 ---
 
 # Biz Context
@@ -26,18 +23,37 @@ Ask the user:
 - What decision will this analysis inform? (e.g., "prioritizing CX investments," "writing a business case for the board," "scoping a transformation program")
 - What materials do you have? Please upload or paste: financial summaries, NPS/VOC reports, org charts, strategy decks, operational data, board papers, investor reports — anything relevant.
 - Are there any aspects of the business you already have a strong view on?
+- Who are your main competitors? Are any of them growing faster or winning customers from you? What do customers experience with them vs. with you?
+
+Do not proceed to the diagnostic until intake is complete. If the user provides complete upfront context, acknowledge receipt and confirm you'll proceed with that as the basis.
 
 Read all provided materials thoroughly before proceeding.
+
+**If no documents are provided:** Proceed with a structured verbal intake. Ask for each domain in sequence: "For Revenue — can you share the revenue trajectory over the last 2-3 years, and what's been driving it?" Continue through all 5 domains, asking 1-2 targeted questions per domain. Mark all outputs as [INFERRED FROM VERBAL CONTEXT] to signal the evidence basis.
 
 ---
 
 ## Step 1: Five-Domain Diagnostic
 
+**Begin Section 1 with a five-row summary table:**
+
+| Domain | Health Rating | One-Line Summary |
+|---|---|---|
+| Revenue & Growth | [rating] | [one sentence] |
+| Customer Metrics | [rating] | [one sentence] |
+| Operational Health | [rating] | [one sentence] |
+| Market Position | [rating] | [one sentence] |
+| Organizational Capability | [rating] | [one sentence] |
+
+Then provide full domain detail below.
+
 Work through each domain systematically. For each domain:
 1. Summarize what the evidence shows
-2. Rate health: **Strong** / **Adequate** / **At Risk** / **Critical**
-3. Cite specific evidence (metric, quote, document reference)
-4. Flag data gaps — what you'd want to know but don't
+2. Rate health: **Strong** / **Adequate** / **At Risk** / **Critical** / **Unassessed** (insufficient data — treat as potential risk)
+3. Cite specific evidence (metric, quote, document reference) — distinguish User-stated from Document-cited
+4. Flag data gaps — what you'd want to know but don't, and what each gap prevents you from concluding
+
+**"Unassessed" domains should be flagged as priority data requests**, not treated as neutral. Absence of evidence is not evidence of absence.
 
 ---
 
@@ -81,11 +97,13 @@ Work through each domain systematically. For each domain:
 
 After completing the domain scan, review which domains have incomplete data.
 
-For any domain where evidence was thin:
+**Trigger this check if:** any domain was assessed primarily on inference rather than evidence, or any health rating is based on fewer than 2 data points.
 
-> "I'm missing data on [Domain/Metric]. This limits my ability to assess [implication]. Do you have anything else I should read, or should I flag this as a data gap in the output?"
+For each such domain:
 
-Wait for response. Update analysis accordingly.
+> "I'm missing data on [Domain/Metric] — I've rated it [health rating] based on [what you had], but this could change significantly with better data. This limits my ability to conclude [specific implication]. Do you have anything else I should read, or should I flag this as a data gap in the output?"
+
+Wait for response. Update analysis accordingly. Do not proceed to Key Tensions if any Critical domain has thin evidence — that domain will likely produce the most important tension.
 
 ---
 
@@ -94,12 +112,18 @@ Wait for response. Update analysis accordingly.
 Identify **3-5 strategic tensions** — places where two true things are in conflict, creating the "why this is hard" of the CX challenge.
 
 Good tensions are specific, evidence-based, and genuinely in conflict. Not:
-- "The company faces pressure to grow while managing costs" (too generic)
+- "The company faces pressure to grow while managing costs" (too generic — this applies to every company everywhere)
 
 But:
 - "NPS has declined 12 points in 18 months at the same time the business is pursuing aggressive growth targets — the customer base being acquired is entering an experience that's getting worse, not better"
 
-Each tension should be a single sentence that captures the conflict clearly.
+The specificity test: would this tension be true for a competitor in a different industry? If yes, rewrite it. Each tension should be a single sentence that captures the conflict clearly, names both sides, and could only apply to this company given this evidence.
+
+---
+
+## Step 2.5: Cross-Domain Pattern Check
+
+Before writing tensions, look for patterns that run across multiple domains simultaneously. If NPS, churn, and employee engagement are all deteriorating at the same time, that is a systemic signal — not three separate problems. Name it explicitly as a pattern before proceeding to tensions. Cross-domain patterns are usually the highest-leverage insight in the diagnostic and the most powerful input to a business case.
 
 ---
 
@@ -110,7 +134,7 @@ Write the strategic "So What" — a short narrative (4-6 sentences) answering: G
 This section connects the diagnostic to the action. It should answer:
 - What aspect of the business most needs CX to perform differently?
 - What happens to the business if CX improvement doesn't happen?
-- What does success look like — what business outcomes would CX improvement drive?
+- What does success look like — expressed as specific, measurable business outcomes (e.g., churn rate, NPS, cost-to-serve) with a realistic timeframe (12-24 months). Anchor these to the metrics already presented in the diagnostic where possible.
 
 ---
 

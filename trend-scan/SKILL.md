@@ -1,10 +1,7 @@
 ---
 name: trend-scan
 description: |
-  Macro trend intelligence for CX strategy. Scans PESTLE dimensions and technology waves to identify the 5-8 forces most relevant to a company's customer experience challenge, scores them for relevance and disruption potential, and maps specific CX implications. Use at the start of a CX transformation project or when building a strategic context for an initiative.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Macro trend intelligence for CX strategy. Scans PESTLE dimensions and technology waves to identify the 5-8 forces most relevant to a company's customer experience challenge, scores them for relevance and disruption potential, and maps specific CX implications. Use at the start of a CX transformation project, when building a strategic context for an initiative, or when a user asks what macro forces are shaping customer expectations — even if they don't use the word "trends". Trigger proactively when users describe a CX challenge and seem to lack environmental context. Never produces generic implications — every trend output names the specific mechanism of impact on a specific touchpoint or behaviour.
 ---
 
 # Trend Scan
@@ -25,8 +22,11 @@ Ask the user:
 - What timeframe matters most? Near-term (1-3 years), mid-term (3-5 years), or long-term (5-10 years)?
 - Are there any uploaded documents (analyst reports, strategy context, market research) I should read first?
 - Are there any macro forces you're already tracking that I should make sure I cover?
+- Who are your 2-3 closest competitors? Have any of them made notable CX moves recently that you're watching?
 
 Read any provided materials before proceeding.
+
+**If no documents are provided:** That's fine — proceed with the verbal context given. Clearly mark all trend signals as [INFERRED FROM CONTEXT] rather than sourced from research materials, and note this at the top of the output so stakeholders know the basis.
 
 ---
 
@@ -53,7 +53,7 @@ Regulation of digital services, privacy law evolution, consumer rights changes, 
 Climate-driven behaviour change, sustainability expectations, physical infrastructure impacts, ESG requirements.
 
 **Tech Waves**
-Specifically: What major technology transitions (e.g., AI agents, spatial computing, ambient interfaces, real-time data) are in the 3-5 year adoption window that will change how customers interact with this company's sector?
+Specifically: What major technology transitions (e.g., AI agents, spatial computing, ambient interfaces, real-time data) are in the 3-5 year adoption window that will change how customers interact with this company's sector? Identify 2-4 tech wave signals with the same structure as PESTLE signals above — name, current state, and industries hit hardest.
 
 ---
 
@@ -69,6 +69,11 @@ For every signal identified, score it:
 **Timeframe:** When will this force materially impact the customer experience?
 **CX Disruption Potential:** 1 = minor friction, 5 = fundamentally changes how customers behave or what they expect.
 
+**CX Disruption Potential anchors:**
+- **5** — This force is actively redefining what customers can get elsewhere, creating a benchmark gap that will reach this company's customers within 12–18 months. Customers are already experiencing it from adjacent industries.
+- **3** — This force is changing background expectations over 2–4 years but is not yet creating acute comparison moments for this company's customers.
+- **1** — This force is real and relevant but will not directly change customer behaviour or expectations within the stated timeframe.
+
 ---
 
 ## Step 2.5: Mandatory Check-In
@@ -76,9 +81,13 @@ For every signal identified, score it:
 After completing the scan table, stop.
 
 Ask the user:
-> "Before I write the implications, here are the signals I've identified as high-relevance: [list top signals]. Are there any forces you're already tracking that I should include? Anything missing from your industry or market context?"
+> "Before I write the implications, here are the signals I've identified as high-relevance: [list top signals]. Are there any forces you're already tracking that I should include? Anything missing from your industry or market context? And do any of these relevance or disruption scores look wrong based on your internal knowledge of the business?"
 
 Wait for their response and incorporate any additions.
+
+**If operating without live interaction** (document generation, batch mode, or the user has provided complete upfront context and said "go ahead"): Note that the check-in is being skipped. State which 5-8 signals are being elevated to the radar and the basis for the selection. Proceed directly to Step 3.
+
+**If the user has named a specific focus area** (e.g., "we're mainly thinking about AI"): Include it fully in the scan but scan independently across all dimensions. If other signals score higher on relevance or disruption, name that tension explicitly. The most valuable output may be telling the user that their focus is right but incomplete, or that a higher-urgency signal exists that they aren't tracking.
 
 ---
 
@@ -94,7 +103,7 @@ For each elevated trend:
   - Names the specific touchpoint or journey stage most affected
   - Identifies whether this creates a risk, an opportunity, or both for this company
 
-**Refuse to write generic implications.** "Customers will expect seamless digital experiences" is not an implication. "AI-powered self-service tools in adjacent industries are training customers to expect real-time resolution without human contact — this company's 48-hour email response model will increasingly feel broken at the specific moment of billing disputes" is an implication.
+**Refuse to write generic implications.** "Customers will expect seamless digital experiences" is not an implication — it could apply to any company in any industry and therefore says nothing useful. "AI-powered self-service tools in adjacent industries are training customers to expect real-time resolution without human contact — this company's 48-hour email response model will increasingly feel broken at the specific moment of billing disputes" is an implication. The test: would this statement be equally true for a competitor in a different sector? If yes, rewrite it until it isn't.
 
 ---
 
@@ -118,7 +127,7 @@ Table of 5-8 elevated trends with scores, followed by full implication narrative
 2-3 intersection points with combined effect descriptions and urgency ratings.
 
 **Section 3: Signals on Watch**
-A brief list of signals that didn't make the radar but warrant monitoring — with the specific trigger that would elevate them.
+A brief list of signals that didn't make the radar but warrant monitoring — with the specific trigger that would elevate them. Each trigger should be specific enough to act on: a regulatory event, a competitor action, a data threshold, or a market milestone. "When this becomes mainstream" is not a trigger. "When [specific competitor] ships [specific capability] and receives strong analyst coverage" is a trigger.
 
 **Section 4: What This Means for the CX Agenda**
-A single synthesizing paragraph (4-6 sentences) connecting the trend picture to the specific CX challenge or strategy question the user named in Step 0.
+A single synthesizing paragraph (4-6 sentences) connecting the trend picture to the specific CX challenge or strategy question the user named in Step 0. This paragraph should answer: given this macro picture, what is the most important thing this company needs to get right in their CX? What would be the cost of moving slowly? It should read like advice from a senior advisor, not a research summary.

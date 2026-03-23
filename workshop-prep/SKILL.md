@@ -1,10 +1,7 @@
 ---
 name: workshop-prep
 description: |
-  Design a workshop for CX ideation, prioritization, or stakeholder alignment. Takes objectives, audience, time, and research inputs (often from /synthesize), then builds a complete runsheet with timed agenda, selected activities, HMW questions, facilitation notes, and a pre-read brief. Use when preparing to facilitate a CX workshop with internal or external stakeholders.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Design a workshop for CX ideation, prioritization, or stakeholder alignment. Takes objectives, audience, time, and research inputs (often from /synthesize), then builds a complete runsheet with timed agenda, selected activities, HMW questions, facilitation notes, and a pre-read brief. Use when preparing to facilitate a CX workshop with internal or external stakeholders, or whenever a user mentions "workshop," "session," "offsite," "co-design," or asks how to get stakeholders aligned on a CX direction. Trigger even when users have no synthesis inputs — the skill will help frame the problem. Designs for the actual humans in the room, not the ideal participant.
 ---
 
 # Workshop Prep
@@ -38,9 +35,9 @@ Ask the user:
 
 ## Step 0.5: Mandatory Objective Confirmation
 
-After intake, confirm the framing before designing.
+After intake, confirm the framing before designing. **This step must appear as an explicit formatted statement in the output — even in document/batch mode — so that the user can verify before the workshop is designed.**
 
-> "Based on what you've told me, the workshop objective is: [restate it precisely]. The key constraint is: [name the most important constraint]. Before I design the agenda, does this framing feel right — or is there a sharper way to define what success looks like?"
+> **Before proceeding:** The workshop objective as I've understood it is: [restate precisely — not paraphrase, but the specific outcome]. The primary constraint shaping the design is: [name the single most important constraint — audience familiarity, time, a specific person in the room, etc.]. I'm designing on this basis. Please correct anything that's wrong before I proceed.
 
 Wait for confirmation before proceeding.
 
@@ -74,6 +71,12 @@ Select the activity sequence that best achieves the objective, given the audienc
 - Calibrate complexity of methods to audience familiarity — don't run Crazy 8s with a CFO who's never done it before without context-setting
 - For hybrid sessions: every activity must work asynchronously; never assume the remote participants are having the same experience as in-room
 
+**Time calibration:**
+- **2 hours:** One objective only. Open (10 min) → Frame the problem (20 min) → ONE diverge activity (35 min) → ONE converge activity (35 min) → Commitments and close (20 min). Cut to this ruthlessly.
+- **Half day (3-4 hours):** Can include two diverge phases or one diverge + one deeper converge. Add one break.
+- **Full day:** Full double-diamond structure. Morning: empathy/problem framing. Afternoon: ideation + prioritization. Build in energy management — session energy drops sharply after lunch.
+- **Multi-day:** Day 1 = research and problem framing. Day 2 = ideation. Day 3 = prioritization and roadmap. Overnight sensemaking is part of the design.
+
 Draft the arc as a simple sequence before building the full runsheet:
 1. Open → 2. Frame → 3. [Diverge] → 4. [Converge] → 5. Close
 
@@ -106,12 +109,17 @@ Write 3-6 HMW questions if the workshop includes ideation. If it's a prioritizat
 ## Step 6: Write the Pre-Read Brief
 
 Write a **1-page pre-read** for participants — what they receive before the session. It should:
-- State the workshop objective in plain language
+- State the workshop objective in plain language (one sentence — not a paragraph)
 - Give just enough context (2-3 key insights from research) to orient participants without overwhelming them
 - Set expectations for what the day will look like and what's expected of participants
 - End with one prompt for participants to reflect on before they arrive ("Come ready to share...")
 
-Keep it to what a busy senior stakeholder will actually read. Max 400 words.
+**Tone calibration:**
+- For exec audiences: direct, strategic, no jargon. Lead with the business stakes. Skip method explanations.
+- For practitioner audiences: can include more context on methods and why they're being used
+- For mixed audiences: write for the exec — practitioners will understand, execs will not translate up
+
+Keep it to what a busy senior stakeholder will actually read. Max 400 words. If your draft is longer, cut the context section first.
 
 ---
 
@@ -136,4 +144,9 @@ Everything needed to run the session (physical and digital).
 Ready-to-send participant brief (≤400 words).
 
 **Section 7: Facilitator Watch-Outs**
-3-5 specific risks for this particular workshop — based on the audience, objective, and format — with mitigation moves.
+3-5 specific risks for this particular workshop — based on the audience, objective, and format — with mitigation moves. Always include:
+- An energy management note for the session's low-energy point
+- A "what if one person dials in" contingency when the session is planned as in-person
+
+**Section 8: Post-Session Documentation Plan**
+Who captures what, in what format, by when. Executives often refer back to "what we agreed" — and without a clean record, agreements become contested. Name: who owns the output, what format it takes (synthesis deck? photo documentation? action list?), and when it will be shared back to participants.

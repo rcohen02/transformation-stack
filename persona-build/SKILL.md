@@ -1,10 +1,7 @@
 ---
 name: persona-build
 description: |
-  Build a rich, research-grounded customer persona using Jobs-to-be-Done, emotional driver mapping, and decision architecture. Use when you have customer research (interviews, surveys, behavioral data, VOC) and need to synthesize it into a persona that will inform journey mapping, service design, or workshop ideation. Refuses to invent data — every claim is traced to evidence.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Build a rich, research-grounded customer persona using Jobs-to-be-Done, emotional driver mapping, and decision architecture. Use when you have customer research (interviews, surveys, behavioral data, VOC) and need to synthesize it into a persona that will inform journey mapping, service design, or workshop ideation. Also trigger when a user wants to do journey mapping and doesn't yet have a persona — this skill should be run first. Refuses to invent data: every claim is tagged as evidenced, inferred, or assumed, and the skill will flag when the data quality is too thin to make reliable decisions.
 ---
 
 # Persona Build
@@ -29,6 +26,8 @@ Ask the user:
 
 Read all provided materials before proceeding.
 
+**If no research is provided:** Do not build a persona from general knowledge. Explain clearly: "To build a persona that's reliable enough to make decisions from, I need some research. I can work with as little as interview notes from 3-5 customers, complaint themes, or behavioral data. Without this, any claims I make would be assumptions — and assumptions baked into a persona get treated as facts during journey mapping and workshop sessions. Can you share any research, even rough notes? If you want to proceed without research, I'll tag every claim as [ASSUMED] and recommend validating the persona before using it for design decisions."
+
 ---
 
 ## Step 1: Extract Jobs-to-be-Done
@@ -39,7 +38,7 @@ From the research materials, identify the three types of jobs this customer is t
 
 **Emotional jobs:** How they want to feel in the process. Not "satisfied" but "in control," "respected," "not judged," "like I made the smart choice."
 
-**Social jobs:** How they want to be perceived by others. What does using this product or service say about them to people they care about?
+**Social jobs:** How they want to be perceived by others. What does using this product or service say about them to people they care about? Don't accept the most obvious reading — ask if there are competing social tensions (e.g., independence vs. family approval, speed vs. being seen as careful). Social jobs are often ambivalent.
 
 For each job: cite the evidence (quote, survey pattern, behavioral signal) that supports it.
 
@@ -66,6 +65,7 @@ Identify 2-4 trigger events — the specific life circumstances, pain moments, o
 - What is their actual technology comfort level (not assumed by demographics)?
 - Which channels do they prefer for which types of interactions? (Important: preferences differ by task type — they may prefer app for simple tasks but want human contact for complex ones)
 - What do they find frustrating about current digital experiences in this category?
+- **Critically:** Distinguish between observed channel behaviour and channel preference. If customers are calling multiple times during a process, that is often compensating behaviour driven by anxiety or broken digital experience — not a stated preference for phone. The channel switch itself is evidence about the emotional quality of the digital experience, not just channel appetite.
 
 ---
 
@@ -95,7 +95,14 @@ Before finalizing the persona, go back through every claim and tag it:
 - **[ASSUMED]** — not supported by the available research; based on general knowledge of this customer type
 
 Then ask the user:
-> "Before I write the final persona card, here's a summary of what's evidenced vs. inferred: [brief summary]. Are there any aspects of this persona that don't match your experience with real customers? Anything I've missed or got wrong?"
+> "Before I write the final persona card, here's a summary of what's evidenced vs. inferred:
+> - **Strongly evidenced:** [list the claims with direct research backing]
+> - **Inferred:** [list the logical inferences, and what they're inferred from]
+> - **Assumed (no research support):** [list anything you had to assume — if this list is long, flag it as a data quality concern]
+>
+> Two things to check: (1) Does anything on the evidenced list not match what you see in real customers? Sometimes survey data misses what actually drives behaviour. (2) Are there important things about this customer that are missing entirely from this picture?"
+
+**If more than 40% of claims are [ASSUMED]:** Flag this explicitly — "The data coverage here is thin. Using this persona for design decisions carries significant risk of designing for assumptions rather than customers. I'd recommend treating this as a hypothesis persona and validating it with at least 3 customer conversations before building a journey map."
 
 Wait for response and update accordingly.
 
@@ -111,7 +118,9 @@ ROLE / SEGMENT: [Their role or segment label]
 TAGLINE: [One sentence that captures their defining tension or truth]
 
 GOALS
-- [Goal 1]
+[Include at least one motivational goal — not just the functional task, but the deeper "why this matters to this person."
+Task goal: "Get a mortgage." Motivational goal: "Become a homeowner without feeling like the system was designed to exclude people like me."]
+- [Goal 1 — motivational]
 - [Goal 2]
 - [Goal 3]
 
@@ -155,4 +164,7 @@ KEY QUOTE
 "[Quote]" [EVIDENCED / COMPOSITE]
 ```
 
-After the card, include a brief **Designer's Note** (3-5 sentences) flagging the most important things a journey designer or workshop facilitator should keep in mind about this persona — the things that are easy to miss or that run counter to assumptions.
+After the card, include a brief **Designer's Note** (3-5 sentences) covering:
+1. The single most important thing a designer might get wrong about this persona — the assumption most likely to be smuggled in
+2. The emotional truth that most data doesn't capture — what the numbers don't show about how this person actually feels
+3. The channel or touchpoint implication that is non-obvious — where this persona behaves differently from what designers typically expect

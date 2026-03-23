@@ -1,10 +1,7 @@
 ---
 name: journey-map
 description: |
-  Map a customer journey moment-by-moment with emotional truth, pain points, and opportunity areas. Takes a persona and scenario, then builds a structured journey map across all stages with touchpoints, customer thoughts, feelings (scored), moments of truth, and opportunities. Use after persona-build to design or redesign a specific customer experience.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Map a customer journey moment-by-moment with emotional truth, pain points, and opportunity areas. Takes a persona and scenario, then builds a structured journey map across all stages with touchpoints, customer thoughts, feelings (scored), moments of truth, and opportunities. Use after persona-build to design or redesign a specific customer experience, or whenever a user wants to understand what a customer actually experiences end-to-end. Trigger when users describe a customer process, ask about pain points in a journey, mention onboarding/complaints/claims/applications, or want to run a workshop that includes empathy work. Maps emotional reality — refuses to produce sanitized process diagrams.
 ---
 
 # Journey Map
@@ -31,11 +28,15 @@ Ask the user:
 
 Read all provided materials before proceeding.
 
+**If no persona is provided:** Ask the user to describe the customer in enough detail to map with emotional truth — at minimum: who they are, what they're trying to achieve, what they're anxious about, and what channels they prefer. Explain: "A journey map without a persona becomes a process diagram. I need to know who I'm mapping for to give each touchpoint emotional truth." If they want to proceed with minimal context, do so — but flag that the emotion scores and customer thoughts will be less reliable.
+
 ---
 
 ## Step 1: Load Channel Vocabulary
 
 Use the Read tool to read `touchpoint-taxonomy.md` in the same folder. This gives you the full vocabulary of channel and touchpoint types to use when naming touchpoints.
+
+**If the file cannot be read:** Use standard channel vocabulary: Digital Self-Service (web, app, portal), Assisted Digital (chat, email, social), Voice (inbound call, outbound call, IVR), In-Person (branch, store, field visit), Physical/Print (mail, document, signage), Third-Party (broker, agent, partner). Continue — do not block on this.
 
 ---
 
@@ -51,19 +52,23 @@ Not: "Initiation," "Contact," "Processing," "Closure."
 
 ## Step 2.5: Mandatory Stage Check-In
 
-After proposing the stages, stop and ask:
+After proposing the stages, stop.
 
-> "Here are the stages I've mapped:
-> 1. [Stage 1]
-> 2. [Stage 2]
+> "Here are the stages I've mapped from the customer's perspective:
+> 1. [Stage 1] — [one sentence: what the customer is doing/experiencing]
+> 2. [Stage 2] — [one sentence]
 > ...
-> Does this capture the full journey? Are there stages missing — or stages that should be split or merged?"
+> Does this capture the full journey? Are there stages missing — or stages that should be split or merged? (Common gaps: pre-trigger awareness, post-resolution follow-up, the comparison/shopping stage before commitment.)"
 
-Wait for confirmation or changes before proceeding.
+**This is a mandatory pause. Do not proceed to Step 3 without stage confirmation.**
+
+If operating without live interaction: complete the check-in as a written exchange — state the proposed stages, describe what each covers, and name what would change if a stage were split, merged, or added. Do not narrate around this step.
 
 ---
 
 ## Step 3: Map Each Stage
+
+Map all touchpoints — including the **absence of touchpoints**. If the customer expects communication at a certain moment and receives none, that silence is a touchpoint and should be mapped with its own row (e.g., "No proactive status update — absence of touchpoint"). Silence is often the highest-scoring pain point in journeys involving waiting.
 
 For each stage, identify all touchpoints. For each touchpoint, complete the full row:
 
@@ -78,6 +83,11 @@ For each stage, identify all touchpoints. For each touchpoint, complete the full
 - **Customer Thought:** Their internal monologue — what they're actually thinking (use first person, specific, not sanitized: "Why is it showing a different amount than last month?" not "The customer considers the bill amount")
 - **Feeling:** Emotion label (e.g., Confused, Anxious, Relieved, Frustrated, Surprised, Resigned, Grateful)
 - **Emotion Score:** 1-5 (1 = very negative, 3 = neutral, 5 = very positive). **Default to what the context suggests, not 3. Justify any score above 3.**
+  - Score 1 examples: discovering unexpected charges, being told to call back, getting conflicting information, system error at critical moment
+  - Score 2 examples: long wait times, having to repeat information, unclear next steps, automated response to emotional situation
+  - Score 4 examples: getting an answer faster than expected, feeling heard by an agent, issue resolved in one contact
+  - Score 5 examples: proactive resolution before they noticed a problem, feeling genuinely valued
+  - Most complaint/claims/application journeys will average 1.5-2.5 across stages. If your average is above 3, you are likely being too generous.
 - **Pain Point:** Specific friction, failure, or unmet need at this touchpoint. Leave blank if genuinely none.
 - **Moment of Truth:** Y/N — is this a touchpoint where the experience materially shapes the customer's perception of the brand? (Mark generously — there are usually more than you think)
 - **Opportunity:** What specific improvement at this touchpoint would change the experience? Be concrete.
@@ -129,7 +139,10 @@ Narrative description of the emotional journey.
 Numbered list with brief rationale.
 
 **Section 5: Top 5 Opportunity Areas**
-Numbered list in impact order, framed as specific improvement → customer outcome → mechanism.
+Numbered list in impact order, framed as specific improvement → customer outcome → mechanism. For each opportunity, also note the backstage constraint or root cause that is currently preventing it — opportunities that don't account for what's behind the experience are hard to action.
+
+**Section 5.5: Post-Resolution Implications**
+A brief note (2-3 sentences) on the emotional state at resolution and what it means for future customer behaviour. Relief is not the same as delight. A customer who finishes relieved the process is over is not a referrer. Name whether the end-state creates advocacy, retention, or churn risk — this is often the most executive-relevant insight in the map.
 
 **Section 6: Design Provocations**
-2-3 provocative questions this journey map raises for the design team — the uncomfortable questions the data is forcing you to ask.
+2-3 provocative questions this journey map raises for the design team — the uncomfortable questions the data is forcing you to ask. Good design provocations challenge assumptions the team will arrive with, not just restate the problems. They should make someone in the room uncomfortable because they implicate a decision the organization has already made. Bad: "How might we improve communication?" Good: "If customers are designing their own workarounds (like calling twice to check status), what does that tell us about how much we actually trust our own processes to work?"

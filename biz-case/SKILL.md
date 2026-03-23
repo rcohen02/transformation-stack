@@ -1,10 +1,7 @@
 ---
 name: biz-case
 description: |
-  Build an executive-ready business case for a CX initiative. Structures the case across seven sections: problem statement, solution hypothesis, target segment, value drivers, ROI logic, risk register, and implementation roadmap. Never fabricates numbers — marks every estimate as data-backed, benchmarked, or assumption. Use when preparing to seek investment or internal approval for a CX program.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Build an executive-ready business case for a CX initiative. Structures the case across seven sections: problem statement, solution hypothesis, target segment, value drivers, ROI logic, risk register, and implementation roadmap. Never fabricates numbers — marks every estimate as data-backed, benchmarked, or assumption. Use when preparing to seek investment or internal approval for a CX program, when a user mentions "board paper," "investment committee," "business case," "approval," or "ROI for CX." Trigger proactively when a user has completed research and synthesis and seems to be heading toward a funding conversation. Builds the strongest honest case — not the most optimistic one.
 ---
 
 # Biz Case
@@ -41,7 +38,7 @@ A strong problem statement:
 - Names the specific customer experience failure (not generic "poor service")
 - Cites specific evidence (metric, research finding, journey insight, complaint data)
 - Connects customer experience failure to business performance consequence
-- Establishes the "why now" — what makes this urgent vs. a standing issue
+- Establishes the "why now" — the "why now" must connect to a competitive, growth, or regulatory urgency — not just an operational trend. Ask: "What happens to the business if this problem persists for another 18 months?" If the answer is "about the same as today," this doesn't justify a major investment. If the answer involves compounding cost, regulatory exposure, or competitive disadvantage, name that explicitly.
 
 Every claim in this section must be marked:
 - **[DATA]** — supported by a specific metric or research finding you've been given
@@ -59,7 +56,7 @@ What is the proposed initiative, and how does it address the problem?
 Stay at the "what" and "why" level. This is not an implementation plan. Describe:
 - What the initiative will do (for customers and/or the organization)
 - Why this approach addresses the root cause (not just the symptom)
-- What makes this the right intervention at this time (vs. alternatives)
+- What makes this the right intervention at this time (vs. alternatives) — specifically name the most likely alternative a decision-maker would propose (often: automation, offshore, incremental improvement, or "just fix the process") and explain why this approach outperforms it on the value/risk tradeoff
 
 Keep to 3-5 sentences. The implementation detail goes in Step 7.
 
@@ -98,14 +95,22 @@ From the library, identify which value drivers apply to this initiative. For eac
 
 ## Step 4.5: Mandatory Numbers Check
 
-After mapping value drivers, stop.
+After mapping value drivers, stop. This step is not optional — a business case built on unchecked assumptions will be challenged and rejected.
 
 Ask:
-> "Before I build the ROI model, I want to make sure I'm using real numbers where possible. Here's what I have and what I'm estimating:
-> **I have actual data on:** [list]
-> **I'm estimating:** [list — state the estimate and the basis]
+> "Before I build the ROI model, I want to confirm which numbers I'm working with vs. estimating.
 >
-> Do you have any of these numbers available? Even rough orders of magnitude will make the case more credible. What can I use?"
+> **Confirmed data (from what you've shared):**
+> | Metric | Value | Source |
+> |---|---|---|
+> | [metric] | [value] | [document or statement] |
+>
+> **What I'm estimating (needs validation):**
+> | Metric | My Estimate | Basis | Confidence |
+> |---|---|---|---|
+> | [metric] | [estimate] | [e.g., industry benchmark, logical inference] | Low / Med / High |
+>
+> Do you have actual numbers for any of the items I'm estimating? Even a directional range (e.g., 'our cost-per-call is somewhere around $8') will make the case more defensible than a benchmark. What can I use?"
 
 Wait for response and update the value driver table accordingly.
 
@@ -151,6 +156,9 @@ For each risk:
 
 Do not list generic risks. Every risk should be specific to this initiative and this organization.
 
+**Generic (unacceptable):** "Risk of scope creep," "Resource constraints," "Stakeholder resistance"
+**Specific (required):** "The contact centre technology vendor has a 9-month implementation lead time — if procurement is delayed beyond Q1, the benefit realization timeline shifts by one quarter and the Year 1 value estimate drops from $X to $Y"
+
 ---
 
 ## Step 7: Implementation Roadmap
@@ -158,7 +166,7 @@ Do not list generic risks. Every risk should be specific to this initiative and 
 Structure delivery across three phases:
 
 **Phase 1 — Foundation** (typically months 1-3)
-What must be true before the main build can start? (Alignment, discovery, baseline measurement, enabling infrastructure)
+What must be true before the main build can start? (Alignment, discovery, baseline measurement, enabling infrastructure). **If root-cause uncertainty is high** (i.e., Risk 1 in the risk register is "the problem is different from what we think"), Phase 1 should include a diagnostic and design phase with a formal gate review before committing to full build investment. A phased commitment is more defensible than a single upfront ask when the problem diagnosis contains assumptions.
 
 **Phase 2 — Build** (typically months 4-9)
 Core delivery — what is being designed, built, tested, and launched?
@@ -172,13 +180,17 @@ For each phase: name 3-5 key milestones, identify dependencies (what must happen
 
 ## Output Format
 
-**One-Page Executive Summary** (write this first, after completing all sections)
-- Headline recommendation (1 sentence)
-- Problem (2 sentences with evidence)
-- Solution (2 sentences)
-- Value (key number or range, marked clearly as estimate or data-backed)
-- Ask (what you need, in one sentence)
-- Top risk (1 sentence)
+**Structure:** Write all seven sections first (Steps 1-7). Then, once the full analysis is complete, write the One-Page Executive Summary and place it at the very top of the output. The summary is written last because it synthesizes the full case — but it reads first because executives read the first page.
+
+**One-Page Executive Summary** (written last, placed first)
+- Headline recommendation (1 sentence — the decision you are recommending, not a description of the document)
+- Problem (2 sentences with evidence — cite specific metrics)
+- Solution (2 sentences — what and why this approach)
+- Value (include: total investment, total 3-year net value, payback period — a CFO who reads only this page should know the ROI without digging further. Mark clearly as [DATA], [BENCHMARKED], or [ASSUMPTION])
+- Ask (what you need approved, in one sentence)
+- Top risk (1 sentence — the risk that most threatens value realization)
+
+**Standalone test:** Can a CFO read only the executive summary and answer: (1) What are we being asked to invest? (2) What's the expected return? (3) When do we break even? (4) What's the biggest risk? If no, add the missing information.
 
 **Full Business Case**
 

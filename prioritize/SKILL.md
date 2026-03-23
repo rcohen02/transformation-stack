@@ -1,10 +1,7 @@
 ---
 name: prioritize
 description: |
-  Prioritize a set of CX initiatives, ideas, or opportunity areas into an actionable portfolio. Scores each initiative across strategic alignment, customer impact, feasibility, and time-to-value, then builds a portfolio view with sequencing recommendation and explicit deprioritization rationale. Use when you have more initiatives than capacity and need to make a defensible, stakeholder-aligned portfolio decision.
-allowed-tools:
-  - Read
-  - AskUserQuestion
+  Prioritize a set of CX initiatives, ideas, or opportunity areas into an actionable portfolio. Scores each initiative across strategic alignment, customer impact, feasibility, and time-to-value, then builds a portfolio view with sequencing recommendation and explicit deprioritization rationale. Use when you have more initiatives than capacity and need to make a defensible, stakeholder-aligned portfolio decision. Trigger when a user asks "where should we start?", "which of these should we do?", "how do we sequence this?", or shares a list of ideas from a workshop or synthesis. Also trigger when a leadership team needs to align on what not to do. Makes explicit trade-offs — refuses to mark everything as high priority.
 ---
 
 # Prioritize
@@ -44,6 +41,15 @@ Ask 1-2 questions maximum per vague initiative, not a full intake form. The goal
 ---
 
 ## Step 2: Score Each Initiative
+
+**Before scoring, consider weight calibration.** The default weights (Strategic Alignment 25%, Customer Impact 35%, Feasibility 25%, Time-to-Value 15%) are good starting points but may need adjustment for context:
+- **Growth mandate:** Consider increasing Strategic Alignment weighting
+- **Cost-reduction mandate:** Consider increasing Feasibility weighting
+- **Short delivery horizon:** Consider increasing Time-to-Value weighting
+
+If you adjust weights, state the adjustment and rationale before scoring.
+
+**Enabling vs. delivering initiatives:** Some initiatives (e.g., VOC programs, data foundations, change management) produce value indirectly — they enable other initiatives to succeed. For these, score Customer Impact as the indirect impact they unlock, not just their direct customer-facing impact. Otherwise, enabling initiatives will be systematically undervalued in the scoring model.
 
 Score every initiative on four dimensions, 1-5 scale:
 
@@ -143,8 +149,11 @@ Write a sequencing narrative (4-6 sentences) that answers:
 - What should follow in the 3-12 month window?
 - What requires prerequisites before it can start (name the specific prerequisite)?
 - What is the dependency chain — if you do X, what does it unlock for Y?
+- **Explicitly:** Of the initiatives scored, which ones can produce demonstrable results within the stated time constraint (e.g., "6 months")? State this directly.
 
 Name specific initiatives and the logic that connects them. Do not produce a generic "start with quick wins then move to strategic bets" statement — connect it to the specific initiatives and their interdependencies.
+
+**For large-system dependencies** (CRM replacements, platform migrations): Name the contingency if the dependency is delayed. Large-system programs almost always have cost overruns and schedule slippage. The sequencing recommendation should not collapse if the dependency is 3 months late.
 
 ---
 
@@ -158,6 +167,8 @@ This section exists for three reasons:
 3. It often includes the condition under which deprioritization would be revisited — "not now, but worth revisiting if [condition]"
 
 Format as: **[Initiative] — [Reason for deprioritization] — [Condition that would change this]**
+
+Example: "Proactive complaint prediction model — While strategically valuable, this requires clean structured complaint data that the organization doesn't yet have, making feasibility a 1 at this time. Revisit when the Voice of Customer program (which is recommended as a Quick Win) has 12 months of standardized data."
 
 ---
 
@@ -177,3 +188,6 @@ Initiative-by-initiative deprioritization rationale with revisit conditions.
 
 **Section 5: Portfolio Risk Assessment**
 What could make this portfolio recommendation wrong? (3 risks: one strategic, one delivery, one external) What's the early warning signal for each?
+
+**Section 6: Team Composition Check**
+A brief note on what capability types the recommended portfolio requires — and whether the stated team is likely to have them. A 12-person team that includes no data scientists cannot deliver an ML-driven initiative at the same feasibility score as one that does. If team composition is unknown, flag the assumption and the risk: "Feasibility scores assume your team includes [X, Y, Z] capability. If any are absent, drop the feasibility score for [initiative] by 1-2 points."

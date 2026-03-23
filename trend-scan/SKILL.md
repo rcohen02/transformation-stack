@@ -47,6 +47,33 @@ Read any provided materials before proceeding.
 
 ---
 
+## Step 0.5: Signal Data Search (if no external data was provided)
+
+Before scanning, gather live signal data to enable Multi-Source Confirmed validation in Step 2. If the user has not provided Google Trends exports, news monitoring data, social/community data, or competitive benchmarking, run the following targeted searches now. Do this automatically — do not ask permission first. Label all web-sourced findings `[SOURCE: Web search — verify before presenting]`.
+
+**News and competitive signals:**
+- Search: `"[industry]" "customer experience" trends [current year]`
+- Search: `"[industry]" innovation OR disruption [current year]`
+- For each competitor named in Step 0: `"[Competitor name]" customer experience OR CX announcement [current year]`
+
+**Regulatory and legal signals** (especially relevant for Financial Services, Healthcare, Telecoms, Energy):
+- Search: `"[industry]" regulation OR "regulatory change" [current year] [geography if known]`
+- Search: `"[industry]" consumer rights OR data privacy [current year]`
+
+**Technology signals:**
+- Search: `"[industry]" AI OR automation customer service [current year]`
+- Search: `"[industry]" digital transformation [current year]`
+
+**Social and community signals** (for consumer-facing industries):
+- Search: `site:reddit.com "[industry]" customer experience OR complaints`
+- Search: `"[industry]" customer expectations [current year]`
+
+Use WebFetch on any highly relevant news articles or analyst summaries found. Extract key claims and the publication date. A signal that appears in recent news coverage qualifies as externally confirmed — use this to populate the Multi-Source Confirmed column in Step 2.
+
+If searches return no useful results for a dimension, note this and proceed with [INFERRED FROM CONTEXT] for that dimension.
+
+---
+
 ## Step 1: PESTLE + Technology Wave Scan
 
 Scan across all seven dimensions. For each dimension, identify 2-4 signals that are active and potentially relevant. Be specific — name the actual trend, its current state (emerging / growing / mature / disrupting), and the industries it's hitting hardest.
@@ -86,7 +113,7 @@ For every signal identified, score it:
 **Timeframe:** When will this force materially impact the customer experience?
 **CX Disruption Potential:** 1 = minor friction, 5 = fundamentally changes how customers behave or what they expect.
 
-**Signal validation:** If external data is available (search trends, news mentions, community discussions), note whether the signal has external confirmation. A trend that is both analytically identified AND appearing in search volume spikes AND generating news coverage AND showing up in community discussions should be treated as higher urgency than one supported by analysis alone. When multiple independent data sources confirm a signal, flag it as **Multi-Source Confirmed** and weight it higher in the radar. When a signal scores high in analysis but has no detectable search or news footprint, flag as **Analyst-Led — validate with market signals.**
+**Signal validation:** When populating the table, check each high-relevance signal against the web-sourced data gathered in Step 0.5 (or any provided materials). If a signal is corroborated by news coverage, regulatory announcements, or community discussion found via search, flag it as **Multi-Source Confirmed** and weight it higher in the radar. If a signal is based only on analytical reasoning with no detectable public footprint in search results or news, flag it as **Analyst-Led — validate with market signals.** A trend that is both analytically identified AND appearing in search results AND generating news coverage AND showing up in community discussions should be treated as higher urgency than one supported by analysis alone. Label any specific confirming sources: `[SOURCE: Web search — verify before presenting]`.
 
 **CX Disruption Potential anchors:**
 - **5** — This force is actively redefining what customers can get elsewhere, creating a benchmark gap that will reach this company's customers within 12–18 months. Customers are already experiencing it from adjacent industries.
@@ -121,7 +148,7 @@ For each elevated trend:
   - Names the specific customer behaviour or expectation this will change
   - Names the specific touchpoint or journey stage most affected
   - Identifies whether this creates a risk, an opportunity, or both for this company
-  - **Where known:** names whether a competitor is already moving on this trend — "Competitor X has launched [capability] against this trend; if unaddressed, this company will face a benchmark gap within [timeframe]." A trend that competitors are already acting on has a different urgency than one they're also ignoring.
+  - **Competitor verification:** Before asserting that a competitor is acting on a trend, use WebSearch to confirm: `"[Competitor name]" [trend name] launch OR announcement OR capability [current year]`. Only state competitor movement if you can cite a specific announcement, press release, or news article. Label the source `[SOURCE: Web search — verify before presenting]`. If confirmed: "Competitor X has launched [capability] against this trend; if unaddressed, this company will face a benchmark gap within [timeframe]." A trend competitors are already acting on has a different urgency than one they're also ignoring.
 
 **Refuse to write generic implications.** "Customers will expect seamless digital experiences" is not an implication — it could apply to any company in any industry and therefore says nothing useful. "AI-powered self-service tools in adjacent industries are training customers to expect real-time resolution without human contact — this company's 48-hour email response model will increasingly feel broken at the specific moment of billing disputes" is an implication. The test: would this statement be equally true for a competitor in a different sector? If yes, rewrite it until it isn't.
 

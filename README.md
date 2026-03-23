@@ -197,6 +197,12 @@ Where gstack encodes engineering and product thinking, KStack encodes CX transfo
 
 ## Changelog
 
+### Web Search Integration — 2026-03-23
+
+`/biz-context`, `/trend-scan`, `/biz-case` — Added live web search and public data retrieval to the three skills where public information meaningfully supplements user-provided context. `/biz-context` now searches for annual reports, review site sentiment, competitor news, and WebFetches the company homepage when data is missing. `/trend-scan` gathers live signal data across PESTLE dimensions before the scan, enabling real Multi-Source Confirmed validation. `/biz-case` searches for industry benchmarks and competitor capability announcements. All web-sourced findings labeled `[SOURCE: Web search — verify before presenting]`. Search is conditional — only runs when user hasn't provided the relevant data.
+
+Full details: [CHANGELOG.md](CHANGELOG.md)
+
 ### Inspired Improvements (continued) — 2026-03-23
 
 `/journey-map` — Stage header blocks (timeframe, business goal, user need per stage, goal-experience tension); named insight cards per stage with sourced evidence; per-stage HMW questions embedded in each stage; linear vs. cyclical journey type; cycle-over-cycle post-resolution modeling. Inspired by real journey map structures (DIY consumer + Enterprise Pro).

@@ -71,7 +71,7 @@ A strong problem statement:
 - Names the specific customer experience failure (not generic "poor service")
 - Cites specific evidence (metric, research finding, journey insight, complaint data)
 - Connects customer experience failure to business performance consequence
-- Establishes the "why now" — the "why now" must connect to a competitive, growth, or regulatory urgency — not just an operational trend. Ask: "What happens to the business if this problem persists for another 18 months?" If the answer is "about the same as today," this doesn't justify a major investment. If the answer involves compounding cost, regulatory exposure, or competitive disadvantage, name that explicitly.
+- Establishes the "why now" — the "why now" must connect to a competitive, growth, or regulatory urgency — not just an operational trend. Ask: "What happens to the business if this problem persists for another 18 months?" If the answer is "about the same as today," this doesn't justify a major investment. If the answer involves compounding cost, regulatory exposure, or competitive disadvantage, name that explicitly. If no competitor analysis was provided, use WebSearch to validate competitive urgency: `"[Competitor name]" [initiative topic] OR capability announcement [current year]`. Label findings `[SOURCE: Web search — verify before presenting]`.
 
 Every claim in this section must be marked:
 - **[DATA]** — supported by a specific metric or research finding you've been given
@@ -112,6 +112,14 @@ Explain:
 ## Step 4: Value Drivers
 
 Use the Read tool to read `value-driver-library.md` in the same folder. This gives you the full vocabulary of CX value drivers.
+
+**Industry benchmark search:** For each value driver where industry benchmarks would strengthen the evidence, use WebSearch to find current published data. Useful searches:
+- `"[industry]" NPS benchmark [current year] OR Forrester OR Bain OR McKinsey`
+- `"[industry]" churn rate average [current year]`
+- `"[industry]" cost per call OR cost-to-serve benchmark`
+- `"[industry]" first contact resolution benchmark`
+
+Label any benchmark found via web search as `[BENCHMARKED — SOURCE: Web search — verify source before presenting]` and include the publication and date if available. Do not fabricate benchmark numbers — if a search returns no credible source, mark the estimate as [ASSUMPTION].
 
 From the library, identify which value drivers apply to this initiative. For each relevant driver:
 

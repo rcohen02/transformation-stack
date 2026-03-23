@@ -1,5 +1,33 @@
 # KStack Changelog
 
+## Web Search Integration — 2026-03-23
+
+Added web search and live data retrieval capabilities to three skills where public information meaningfully supplements what users provide. All web-sourced findings are labeled `[SOURCE: Web search — verify before presenting]` to maintain evidence discipline. Search is conditional — triggered only when the user has not provided the relevant data, not as a replacement for user-supplied materials.
+
+### biz-context
+
+- **New Step 0.5 — Public Data Search:** If financial data, customer sentiment, or competitive intelligence is missing, Claude automatically searches for: annual reports and investor relations pages (WebFetch), review site sentiment (Trustpilot/G2), competitor announcements, and WebFetch of the company homepage to assess digital presence. Results labeled `[SOURCE: Web search — verify before presenting]`
+- **Step 1.5 (Data Gap Check):** Now explicitly offers to search public sources when the user cannot provide additional materials
+- **Domain 2 — Unfiltered Sentiment:** If no sentiment data provided and Step 0.5 hasn't already retrieved it, skill now runs targeted WebSearch and WebFetch for review site results
+- **Domain 4 — Competitive News Velocity:** If no competitor intelligence provided, skill now searches for `"[Competitor name]" announcement OR launch OR partnership [current year]`
+
+### trend-scan
+
+- **New Step 0.5 — Signal Data Search:** If no external signal data (Google Trends, news monitoring, social data, competitive benchmarking) was provided, Claude automatically runs searches across PESTLE dimensions: industry CX trends, regulatory changes, technology signals, Reddit community sentiment, and competitor announcements. Results feed directly into Multi-Source Confirmed validation in Step 2
+- **Step 2 — Signal Scoring:** Multi-Source Confirmed definition is now operational — signals corroborated by Step 0.5 search results are marked Multi-Source Confirmed; signals with no detectable public footprint are marked Analyst-Led
+- **Step 3 — Competitor Actions:** Before asserting competitor movement, skill now verifies via WebSearch and labels source. Only stated if a specific announcement or news article confirms it
+
+### biz-case
+
+- **Step 1 — Problem Statement "Why Now":** If no competitor analysis provided, skill now searches for competitor capability announcements to validate competitive urgency
+- **Step 4 — Value Drivers:** After reading value-driver-library.md, skill now runs targeted WebSearch for industry benchmarks (NPS ranges, churn rates, cost-per-call, FCR rates by industry). Benchmark label extended to `[BENCHMARKED — SOURCE: Web search — verify source before presenting]` with publication and date
+
+### Skills NOT changed
+
+`scan-blockers`, `persona-build`, `journey-map`, `service-map`, `synthesize`, `prioritize` — these skills operate on internal/proprietary data that web search cannot surface. Adding search to these would introduce noise without improving analytical quality.
+
+---
+
 ## Inspired Improvements (continued, 3) — 2026-03-23
 
 Inspired by n8n user interview analysis agent requirements document covering multi-interview synthesis methodology.

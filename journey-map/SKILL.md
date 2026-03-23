@@ -47,6 +47,32 @@ Read all provided materials before proceeding.
 
 ---
 
+## Step 0.5: Persona and Scope Confirmation
+
+**This is a mandatory gate. Do not proceed to mapping until the user confirms.**
+
+After reading all provided materials, summarize what you understand and present it for confirmation before doing any mapping work:
+
+> **Before I start mapping, I want to confirm I have the right customer and the right journey.**
+>
+> **Persona I'm mapping for:**
+> [Name or description] — [one sentence capturing who they are, what they're trying to achieve, and their dominant emotional state entering this journey]
+> Source: [/persona-build output / described verbally / inferred from research — flag which]
+>
+> **Journey scope:**
+> - Trigger: [The specific moment that starts this journey]
+> - End point: [What the customer needs to have achieved for the journey to be complete]
+> - Type: [Linear / Cyclical — and why]
+>
+> **My understanding of what makes this journey distinctive for this customer:**
+> [1-2 sentences — not a restatement of the brief, but what you've inferred from the persona and context about what matters most to this specific person in this specific journey. This is where you show you've actually read the inputs.]
+>
+> **Before I build anything: is this the right customer and the right journey?** If there's a different customer segment this should be mapped for, or the scope should start earlier or end later, now is the moment to adjust — before I've built 6 stages of the wrong map.
+
+Wait for confirmation before proceeding. Adjust persona understanding and scope based on response.
+
+---
+
 ## Step 1: Load Channel Vocabulary
 
 Use the Read tool to read `touchpoint-taxonomy.md` in the same folder. This gives you the full vocabulary of channel and touchpoint types to use when naming touchpoints.

@@ -60,6 +60,37 @@ Wait for the system list or confirmation to proceed with provisional approach be
 
 ---
 
+## Step 0.75: Journey, Persona, and Stage Confirmation
+
+**This is a mandatory gate. Do not build any blueprint layers until the user confirms.**
+
+A full service blueprint for the wrong journey, the wrong customer, or the wrong set of stages is expensive to produce and useless to action. After gathering inputs and the system inventory, confirm the scope before building anything:
+
+> **Before I map any layers, I want to confirm we're building the right blueprint.**
+>
+> **Customer this blueprint is for:**
+> [Persona name or description] — [one sentence: who they are and what they're trying to achieve in this journey]
+> Source: [/journey-map output / /persona-build output / described verbally — flag which, and flag if absent]
+>
+> **Journey stages I'll be blueprinting:**
+> 1. [Stage name] — [one sentence: what the customer is doing/experiencing]
+> 2. [Stage name] — [one sentence]
+> ... (list all stages from the journey map, or proposed stages if no journey map was provided)
+>
+> **Systems I'll be mapping against:**
+> [List the systems confirmed in Step 0.5, or note which are provisional/assumed]
+>
+> **Teams and roles I understand to be involved:**
+> [List org units identified so far]
+>
+> **Two things to confirm before I proceed:**
+> 1. Is this the right customer? If this journey is shared by multiple customer types with meaningfully different backstage needs, name them now — it may be worth building separate blueprints, or flagging the variation within this one.
+> 2. Are these the right stages? The blueprint I build will match these stages exactly. If a stage is missing (e.g., a pre-sales stage, a post-resolution follow-up, an escalation path), add it now — adding a stage after the blueprint is built means rebuilding a layer, not just appending.
+
+Wait for confirmation before proceeding to Step 1.
+
+---
+
 ## Step 1: Map the Five Layers
 
 For each journey stage, map all five layers of the service blueprint. Present as one table per stage:

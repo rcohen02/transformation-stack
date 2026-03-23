@@ -18,6 +18,23 @@ The persona you build will be used to design journeys, run workshops, and make p
 
 Before building, establish what you're working with.
 
+**What to upload — persona quality is directly proportional to research quality. Priority order:**
+
+| File type | Why it helps |
+|---|---|
+| **Client-provided audience research** (brand studies, segmentation decks, ICP documents, audience surveys) | The highest-value input — your client has often done significant research that shouldn't be recreated |
+| **Customer interview transcripts** | The richest source of emotional jobs, exact language, and non-obvious behavior patterns |
+| **Call recording summaries or contact centre notes** | Captures how customers behave under stress — more revealing than survey responses |
+| **Survey data with verbatim comments** | Verbatim comments matter far more than scores — upload those specifically |
+| **CRM segment profiles or behavioral cohort data** | Shows what customers actually do, distinct from what they say they do |
+| **VOC / NPS verbatim reports** | Customer language in their own words; grounds emotional jobs in evidence |
+| **Complaint theme analysis** | Reveals what customers care about enough to complain — high-signal for anxieties and unmet needs |
+| **Review site exports** (Trustpilot, G2, App Store, Amazon) | Unfiltered peer-to-peer language, including switch reasons and competitive comparisons |
+| **Reddit / community forum exports** | Where customers say what they really think; captures emotional language surveys don't |
+| **Social listening reports** | Behavioral patterns and sentiment at scale |
+| **Search behavior data** (Google Trends, keyword research) | When and what customers search for — reveals trigger timing and decision vocabulary |
+| **Usability test notes or session recordings** | How customers actually navigate — often contradicts stated preferences |
+
 Ask the user:
 - Who is this persona? What customer segment, role, or type are we focusing on?
 - What research do you have? Please upload or paste everything you have — any combination of:
@@ -36,6 +53,13 @@ Read all provided materials before proceeding. **Prioritize client-provided audi
 ---
 
 ## Step 1: Extract Jobs-to-be-Done
+
+**If multiple interview transcripts are provided:** Do not read all interviews as a single undifferentiated mass. Analyze each transcript individually first — extract the JTBD evidence from each person separately — then surface the cross-interview patterns. This matters because smoothing over individual interviews hides the variation that is itself diagnostic. If 5 of 6 customers describe a functional job one way and 1 describes it differently, that outlier is a segment signal, not noise.
+
+**Quote attribution standard:** When citing interview evidence, use this format throughout:
+> "Quote text" — Source: [role/type of interviewee, e.g., "first-time customer," "churned user," "enterprise buyer"] — Context: [situation when they said it] — Reveals: [what JTBD, anxiety, or behavior pattern this surfaces]
+
+**Evidence hierarchy:** When a theme appears across multiple interviews, note: how many interviews raised it, whether it appears consistently across segments or only in one, and how high-stakes it is for the customer. "Raised in 5 of 7 interviews, across both new and returning customers, in high-stress moments" is more actionable than "evidenced."
 
 From the research materials, identify the three types of jobs this customer is trying to accomplish:
 
@@ -182,7 +206,14 @@ KEY QUOTE
 "[Quote]" [EVIDENCED / COMPOSITE]
 ```
 
-After the card, include a brief **Designer's Note** (3-5 sentences) covering:
+After the card, include a **Research Gaps** section (3-5 bullet points):
+- What questions the interviews raised but couldn't definitively answer
+- Where participants contradicted each other in ways that couldn't be resolved into a single pattern
+- What follow-up research would most change the persona if it existed
+
+This section prevents the persona from being used with false confidence in areas where the evidence is actually thin or contested. A persona that knows its own gaps is more trustworthy than one that doesn't.
+
+Then include a brief **Designer's Note** (3-5 sentences) covering:
 1. The single most important thing a designer might get wrong about this persona — the assumption most likely to be smuggled in
 2. The emotional truth that most data doesn't capture — what the numbers don't show about how this person actually feels
 3. The channel or touchpoint implication that is non-obvious — where this persona behaves differently from what designers typically expect

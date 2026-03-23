@@ -20,8 +20,33 @@ Ask the user:
 - What company or organization is this for? What industry?
 - What CX outcomes are being blocked — what is the program trying to achieve and failing to?
 - How long has this program been running, and what has been tried already? (If a program has been running 12+ months with minimal progress, this is diagnostic evidence — ask "what has been tried, and what stopped it?")
-- What materials do you have? (Paste interview notes, process docs, org context, or any outputs from /biz-context directly into the chat)
 - Is there anything you already suspect is a major blocker?
+
+**What to upload — the more of these you share, the more specific and evidence-grounded the blocker map will be:**
+
+| File type | Why it helps |
+|---|---|
+| **Stakeholder interview transcripts** (leadership, frontline, ops managers) | Reveals what people say vs. what they'll put in writing — the most direct source of cultural and political blockers |
+| **Previous CX program post-mortems or retrospectives** | What was tried and stopped is more diagnostic than what was planned |
+| **Org charts and team structure docs** | Reveals fragmented ownership, matrix complexity, and decision rights gaps |
+| **Process documentation or workflow diagrams** | Shows where handoffs live and where accountability is unclear |
+| **Employee engagement or NPS survey results** | Surfaces cultural and capability blockers that leadership may not see |
+| **Customer complaint data or complaint theme analysis** | Reveals which blockers are customer-visible vs. only internally felt |
+| **/biz-context output** | Pre-loads the business performance picture so blockers can be connected to business impact |
+| **Strategy or transformation roadmaps** | Reveals whether the program has executive alignment and a clear mandate |
+| **Any previous audit, diagnostic, or review reports** | Prior diagnoses accelerate the scan and highlight what's already been identified but not addressed |
+
+If you have none of these, describe the situation verbally — the skill will form hypotheses and probe from there.
+
+**Four additional probes that reveal the blockers most programs miss:**
+
+1. **Vision cascade:** "If you asked a frontline team member what CX success looks like for this organization, what would they say? Would different teams describe it the same way?" — Misalignment here means CX initiatives can't get sustained operational support, because working teams have no shared compass for what they're building toward.
+
+2. **Decision rights:** "Where do decisions typically stall in this organization? What kinds of decisions require committee sign-off or escalation that you'd expect a team to own?" — Decision authority gaps create invisible wait states throughout the service and kill velocity in CX programs.
+
+3. **Execution culture:** "When your organization generates a good idea, what typically happens next — does it get prototyped and tested quickly, or does it go into a planning process?" — An org that consistently turns doing into strategizing has a structural execution blocker, not just a resource problem.
+
+4. **Goal alignment:** "Do the teams involved in this CX program have performance metrics that support each other — or that compete?" — Teams individually winning on their own KPIs while collectively producing a broken customer experience is one of the most common and hardest-to-see blocker patterns.
 
 Read any uploaded or pasted materials thoroughly before proceeding.
 
@@ -33,11 +58,15 @@ Read any uploaded or pasted materials thoroughly before proceeding.
 
 Use the Read tool to read the file `blocker-taxonomy.md` in the same folder as this skill. This gives you the full taxonomy of blocker categories to work against.
 
-**If the file cannot be read:** Use these eight categories: Culture & Leadership, Org Structure & Governance, Process & Operations, Technology & Data, People & Capability, Regulatory & Compliance, Market & Competitive, Economic & Environmental. Proceed with these — they cover the full landscape.
+**If the file cannot be read:** Use these categories: Culture & Leadership, Org Structure & Governance, Process & Operations, Technology & Data, People & Capability, Regulatory & Compliance, Market & Competitive, Economic & Environmental. Also include: **Decision Rights & Autonomy** (who can approve, escalate, or reject CX work at each level — and where that map is unclear or creates bottlenecks) and **Goal & Incentive Misalignment** (teams with competing KPIs that collectively produce broken customer experience even when each team is individually performing). Proceed with these — they cover the full landscape.
 
 ---
 
 ## Step 2: Scan for Blockers
+
+**If stakeholder interview transcripts are provided:** Extract blocker evidence from each interview separately before synthesizing into the table. The gap between what different stakeholder groups say is itself a blocker signal — when leadership says "our teams are aligned" and frontline staff describe the same situation as "we're told what to do but it never actually changes," that contradiction is not noise to smooth over. It is a specific class of blocker (vision cascade failure, or psychological safety gap) that only appears when you look across interviews, not within a single one.
+
+For each blocker in the table, note which stakeholder group(s) confirmed it and whether different groups described it differently. A blocker that leadership is unaware of but frontline staff live with daily has a different addressability than one both groups name.
 
 Work systematically through every category in the taxonomy. For each blocker you find evidence for in the inputs, record it in a table with:
 
@@ -80,6 +109,8 @@ Within each group, order by severity descending.
 
 **After grouping:** Note any blocker pairs or clusters that reinforce each other — where Blocker A makes Blocker B harder to address, or where they share a common root cause. Name this explicitly: "These blockers compound each other: [A] creates the conditions that make [B] intractable, which in turn sustains [C]." This systems-level view helps program directors understand why addressing blockers one at a time rarely works.
 
+**Watch specifically for the goal misalignment compound:** This is when multiple teams each perform well on their own metrics while collectively producing a poor customer experience — and no single team feels accountable for the failure. It looks like: the contact centre hits its handle time target, the digital team hits its self-serve adoption target, and the operations team hits its processing SLA — but the customer's end-to-end experience is a mess because no one owns the seams. This is structurally different from a single siloed team. It's a systemic incentive failure, and it won't be fixed by better collaboration — it requires changing what gets measured and who is accountable for the whole.
+
 ---
 
 ## Step 4: Where to Start
@@ -101,6 +132,8 @@ Identify **2-3 "landmine" blockers** — ones that look manageable on the surfac
 - Cultural or leadership blockers that don't show up in project plans
 - Technology dependencies that become critical at scale
 - Regulatory constraints that only surface late in design
+- **Competing team metrics:** When the teams required to deliver a CX change are each measured on different outcomes, collaboration is structurally incentivized against. The teams are polite in workshops and unresponsive when it matters. This landmine is deceptive because it presents as a people or communication problem when it's actually a measurement architecture problem. Early warning signal: cross-functional working groups that agree on everything and change nothing.
+- **Decision rights vacuum:** CX programs that can't identify who has the authority to approve key changes — and therefore route everything to escalation or committee — will stall at every implementation gate. This looks like governance and feels like process, but the root cause is that no one has actually been given the authority to say yes. Early warning signal: decisions that were made in steering group that have to be re-made at team level because frontline managers weren't part of the original mandate.
 
 For each landmine: name it, explain why it's deceptive, and describe the early warning signal to watch for.
 

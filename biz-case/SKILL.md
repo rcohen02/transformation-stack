@@ -22,7 +22,20 @@ Ask the user:
 - **Initiative name and one-line description:** What is this initiative, in one sentence?
 - **Audience:** Who will read this? (C-suite, board, investment committee, steering group?) What do they care most about?
 - **Investment ask:** What's the rough order of magnitude? (e.g., <$500K, $1-5M, $5M+) And what is it asking for — budget, headcount, executive mandate, all of the above?
-- **Available inputs:** Please paste or upload any of the following that exist: /biz-context output, /scan-blockers output, /synthesize output, journey maps, research summaries, any financial or operational data
+- **Available inputs:** Upload everything you have — the more grounded the inputs, the more defensible the case:
+
+| File type | Why it helps |
+|---|---|
+| **/biz-context output** | Pre-loads the business performance picture and key tensions — the foundation of the problem statement |
+| **/synthesize output** | The strategic insights and opportunity framing that the business case is built to address |
+| **/scan-blockers output** | Informs the risk register with specific, org-contextualized blockers |
+| **Journey maps** | Grounds the customer problem statement in specific touchpoints and emotion data |
+| **Financial data** (P&L, cost-to-serve, revenue by segment) | Required for a credible ROI model — without actual numbers the case rests on assumptions |
+| **Operational metrics** (NPS trend, churn rate, complaint volumes, resolution rates) | The baseline metrics that the investment case is promising to move |
+| **Benchmark reports** | Industry comparisons for value driver impact ranges — makes estimates defensible |
+| **Competitor analysis** | Strengthens the "why now" urgency argument when competitors are moving |
+| **Prior business cases or investment memos** | Shows the audience, framing, and evidence bar expected by this organization's decision-makers |
+| **Regulatory or compliance documents** | For regulated industries — flags constraints that affect solution scope and risk rating |
 - **Existing numbers:** Do you have any actual metrics I should use? (e.g., current NPS, churn rate, cost-to-serve, complaint volumes, conversion rates) — I will use these rather than estimates where available.
 - **Timeline:** What's the timeframe for benefits to materialize?
 

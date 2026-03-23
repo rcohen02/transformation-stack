@@ -20,7 +20,19 @@ Ask the user:
 - What company or organization is this for? What industry/sector?
 - What is the CX challenge or opportunity this trend scan will inform? (e.g., "redesigning the onboarding journey," "justifying CX investment to the board," "identifying where to innovate in the next 3 years")
 - What timeframe matters most? Near-term (1-3 years), mid-term (3-5 years), or long-term (5-10 years)?
-- Are there any uploaded documents (analyst reports, strategy context, market research) I should read first?
+**What to upload — the more of these you share, the more specific and grounded the trend radar will be:**
+
+| File type | Why it helps |
+|---|---|
+| **Industry analyst reports** (Gartner, Forrester, McKinsey, sector-specific) | Authoritative trend signals with trajectory and adoption data |
+| **Strategy or board decks** | Reveals which trends leadership is already tracking and the strategic framing to align to |
+| **Competitor intelligence reports or press coverage** | Shows which trends competitors are acting on — the most actionable urgency signal |
+| **Customer research reports** (NPS verbatim, VOC summaries, survey data) | Grounds social and behavioral trends in actual customer language |
+| **Google Trends exports or keyword research** | Shows real demand signals — what customers are actually searching for and when |
+| **News monitoring or media analysis exports** | Surfaces trend velocity through coverage volume and sentiment |
+| **Social listening or community data exports** | Reveals how audience is discussing trends in their own words |
+| **Competitive benchmarking reports** | Reveals where competitors have already moved on specific trends |
+
 - Do you have any of the following real-world signal data? (Any of these significantly sharpen the trend implications beyond inference):
   - **Search behavior data:** Google Trends exports, keyword research, search volume trends showing what customers are actually searching for and when
   - **News monitoring data:** news mention reports, media analysis, competitor press coverage

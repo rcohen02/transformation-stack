@@ -1,5 +1,50 @@
 # KStack Changelog
 
+## Inspired Improvements (continued, 2) — 2026-03-23
+
+### All skills — What to Upload
+
+Every skill's Step 0 now includes an explicit **"What to Upload"** table listing specific file types, why each helps, and the priority order. Previously, intake questions said "upload anything relevant" — now each skill names exactly what to bring.
+
+| Skill | Primary inputs named |
+|---|---|
+| `/trend-scan` | Analyst reports, strategy decks, competitor intelligence, Google Trends exports, news monitoring, social listening, competitive benchmarking |
+| `/biz-context` | Annual reports, board papers, financial summaries, NPS/VOC reports, org charts, operational dashboards, competitor analysis, website analytics, review site analysis |
+| `/scan-blockers` | Stakeholder interview transcripts, post-mortems, org charts, process docs, employee engagement surveys, complaint data, strategy roadmaps, prior audit reports |
+| `/persona-build` | Client audience research files, interview transcripts, call recordings, survey verbatim, CRM profiles, complaint analysis, review site exports, community data, search behavior data |
+| `/journey-map` | persona-build output, interview transcripts, complaint data, existing journey maps, session recordings, customer survey data, social listening exports |
+| `/service-map` | journey-map output, process documentation, workflow diagrams, org charts, system architecture, SLA docs, stakeholder interview transcripts, case management data, incident logs |
+| `/synthesize` | All KStack skill outputs, customer research reports, business performance data, stakeholder interview notes, complaint analysis, workshop outputs |
+| `/biz-case` | biz-context output, synthesize output, financial data, operational metrics, benchmark reports, competitor analysis, prior investment memos |
+| `/prioritize` | synthesize output, biz-case summaries, biz-context output, scan-blockers output, budget constraints, technology roadmap, org capability assessment |
+
+### scan-blockers
+
+- **Step 0 intake:** Added four specific diagnostic probe questions drawn from organizational assessment research: vision cascade (can working teams describe CX success?), decision rights (where do decisions stall?), execution culture (does the org prototype or conceptualize?), goal alignment (do team metrics compete?)
+- **Step 2 fallback categories:** Added Decision Rights & Autonomy and Goal & Incentive Misalignment as named categories alongside the standard eight
+- **Step 2 (interview protocol):** When stakeholder transcripts are provided, now instructs analysis per interview before synthesis — inter-stakeholder contradictions are named as a blocker signal type, not smoothed over
+- **Step 3 (compound system):** Added "Goal Misalignment Compound" as a named compound pattern — when each team performs well on their own metrics while collectively producing a broken customer experience
+- **Step 5 (Landmines):** Added two named landmine types: Competing Team Metrics (polite in workshops, unresponsive when it matters) and Decision Rights Vacuum (steering group makes decisions that frontline managers re-litigate)
+- **blocker-taxonomy.md:** Added four new blockers: Vision Cascade Failure and Execution-Ideation Imbalance (to Culture & Leadership); Decision Rights Ambiguity and Competing Team KPIs (to Organizational Structure)
+
+### service-map
+
+- **Layer 3 (Backstage):** Added Decision Points guidance — explicitly call out where backstage decisions are made, who has the authority, and what happens when the decision-maker is unavailable. Decision rights failures are distinct from process failures and require different fixes
+- **Stage blueprint:** Added Clock Stops field — where in each stage does a request sit waiting? What is it waiting for? Idle time between process steps is where customer frustration accumulates and is typically invisible in process documentation
+- **Failure Point Register:** Added Type column with five named failure point types: Process failure, Decision rights failure, Capability gap, System failure, Incentive misalignment. Naming the type determines the fix
+- **Handoff Risk Register:** Added Competing Metrics column — explicitly surfaces whether sending and receiving teams have different success metrics. Handoffs that fail because of incentive misalignment are not fixed by better process documentation
+- **Step 5 (Systemic Design Opportunities):** Added Incentive Architecture Check — redesigned backstage won't stick if the teams delivering it are measured on things that conflict with the new design. Incentive change named as a prerequisite, not a nice-to-have
+
+### persona-build, scan-blockers, synthesize — Interview analysis methodology
+
+Inspired by production user interview analysis workflows. Applied to all three skills that use interview transcripts as primary inputs:
+
+- **persona-build:** Individual transcript analysis before cross-interview synthesis; structured quote attribution (source + context + reveals); evidence hierarchy noting frequency and segment coverage; Research Gaps as a named output section
+- **scan-blockers:** Per-interview extraction before blocker table synthesis; inter-stakeholder contradiction named as a blocker signal
+- **synthesize:** Evidence hierarchy in theme evidence (source count + source type diversity); inter-source contradictions flagged as findings, not omissions
+
+---
+
 ## Inspired Improvements (continued) — 2026-03-23
 
 ### journey-map

@@ -16,6 +16,8 @@ A reference taxonomy of CX blockers for use with the `/scan-blockers` skill. Org
 - Low psychological safety — staff don't surface problems up the chain; issues stay hidden until they're critical
 - CX seen as "soft" or marketing — experience improvement not treated as a business performance lever
 - Senior sponsor fragility — CX program depends on a single executive champion; vulnerable to leadership change
+- Vision cascade failure — the CX strategic direction is clear at leadership level but has not translated into how working teams prioritize, decide, or measure their daily work; frontline teams cannot connect their activities to the org's stated CX vision
+- Execution-ideation imbalance — the org generates strong strategy and ideas but lacks the mechanisms, mandate, or appetite to prototype and test quickly; good thinking accumulates as documentation and workshops rather than live capability
 
 ### 2. Organizational Structure
 
@@ -26,6 +28,8 @@ A reference taxonomy of CX blockers for use with the `/scan-blockers` skill. Org
 - Frontline staff disempowered — rules and systems force staff to say "I can't help you with that"
 - No cross-functional governance — no forum where product, ops, service, digital, and marketing align on customer experience
 - Distance between strategy and frontline — leadership has no direct signal from frontline experience; decisions made in vacuum
+- Decision rights ambiguity — no clear map of who can approve, prioritize, or reject CX work at each level; decisions default to escalation or committee not because they're strategic, but because no one has been explicitly given the authority to decide
+- Competing team KPIs — teams required to collaborate on CX delivery have success metrics that pull in different directions; each team can be individually performing while the collective customer outcome is poor; the failure belongs to no one and the incentive to fix it belongs to no one
 
 ### 3. Process & Operations
 

@@ -25,6 +25,22 @@ Ask the user:
 - What process documentation do you have? (Upload or paste process maps, procedure docs, org charts, system architecture diagrams, anything relevant)
 - Are there known failure points or complaint patterns I should know about?
 
+**What to upload — the more of these you share, the more accurate the blueprint:**
+
+| File type | Why it helps |
+|---|---|
+| **/journey-map output** | The customer action layer; without this the blueprint is built on assumed customer behavior |
+| **Existing process maps or workflow diagrams** | The fastest way to populate the backstage and support layers accurately |
+| **System architecture or tech stack diagrams** | Required for an accurate systems layer; without it, systems are provisional |
+| **Org charts / team structure** | Identifies which teams own which layers and where accountability gaps exist |
+| **SLA documentation** | Reveals where the org has formally defined (and likely violated) service commitments |
+| **Stakeholder interview transcripts** (ops managers, frontline staff) | Frontline staff know where the process actually breaks — different from where it's documented to break |
+| **Customer complaint data or contact reason analysis** | Confirms which failure points are customer-visible and their frequency |
+| **Case management or ticket data exports** | Shows processing volumes, queue times, and where cases stall — makes clock stops visible |
+| **Incident or defect logs** | Reveals system failure patterns that wouldn't appear in process documentation |
+
+If you have none of these, describe the journey and team structure verbally — the blueprint will be provisional but structured enough to validate with stakeholders.
+
 **If no journey map is provided:** Note this explicitly in the output header: "This blueprint was produced without a journey map input. Customer action data and emotional context are inferred from service design patterns. Running /journey-map first would produce a more grounded blueprint."
 
 **If no known failure points are provided:** Flag in the output that all failure points were identified through structural analysis, not confirmed by complaint or operational data. Add a "Confidence" tag to each failure point: Confirmed (from known complaint patterns) / Inferred (from structural analysis) / Hypothesised (potential risk with no direct evidence).
@@ -60,6 +76,8 @@ What the organization visibly does in response to the customer. The touchpoints,
 **Layer 3 — Backstage Actions**
 What staff and teams do behind the scenes to support the frontstage. Internal processes, decisions, and activities the customer doesn't see but that directly enable the service. **Be specific:** "Operations team processes application" is not a backstage action. "Credit Operations retrieves customer income data from three separate systems (CRM, income verification platform, core banking), manually reconciles discrepancies, and routes to assessor queue" is a backstage action.
 
+**Decision Points:** For each stage, explicitly identify where a decision is being made backstage. Name: who makes it, what authority level it requires, and what happens if the decision-maker is unavailable or the case is ambiguous. Decision points are a distinct failure type from process failures — a process can be perfectly designed but stall every time it hits a decision that no one has been empowered to make. "Awaiting manager approval" appearing in a case queue is not a process problem; it is a decision rights problem.
+
 **Layer 4 — Support Processes**
 Internal processes that support the backstage — other departments, teams, or workflows that must function correctly for the front and backstage to work. Includes approvals, data requests, handoffs between teams.
 
@@ -78,10 +96,11 @@ STAGE: [Stage name from journey map]
 | CUSTOMER ACTIONS | [What customer does] |
 | FRONTSTAGE | [What customer sees/hears from org] |
 | --- LINE OF VISIBILITY --- | |
-| BACKSTAGE | [Internal staff actions] |
+| BACKSTAGE | [Internal staff actions + Decision Points: who decides what, at what authority level] |
 | SUPPORT PROCESSES | [Supporting team actions / workflows] |
 | SYSTEMS | [Platforms, tools, data flows] |
 
+Clock Stops: [Where in this stage does a case / request / item sit waiting? What is it waiting for — a decision, a queue, a system process, an upstream team? Clock stops are not the same as process steps — they are the idle time between steps, and they are usually where customer frustration accumulates most.]
 Failure Points: [Any identified at this stage]
 Handoff Risks: [Any ownership transfers at this stage]
 Complexity Rating: Low / Medium / High / Very High
@@ -97,9 +116,18 @@ After completing all stages, compile a Failure Point Register — a consolidated
 
 For each failure point:
 
-| Failure Point | Stage | Layer | Severity | Root Cause Hypothesis | Frequency | Confidence |
-|---|---|---|---|---|---|---|
-| [Description] | [Stage] | [Layer] | High / Med / Low | [What's likely causing it] | Common / Occasional / Rare | Confirmed / Inferred / Hypothesised |
+| Failure Point | Stage | Layer | Type | Severity | Root Cause Hypothesis | Frequency | Confidence |
+|---|---|---|---|---|---|---|---|
+| [Description] | [Stage] | [Layer] | [Type — see below] | High / Med / Low | [What's likely causing it] | Common / Occasional / Rare | Confirmed / Inferred / Hypothesised |
+
+**Failure Point Type:** Name the category of failure — this determines the nature of the fix:
+- **Process failure** — the process itself is broken, missing, or poorly designed
+- **Decision rights failure** — the process exists but stalls because no one is empowered to decide
+- **Capability gap** — the step requires a skill, role, or knowledge that the org doesn't currently have; the person doing it is compensating or approximating
+- **System failure** — the technology is missing, unavailable, or requires manual workaround
+- **Incentive misalignment** — the team responsible for this step is measured on something that conflicts with doing it well for the customer
+
+Naming the type matters because the fix is different for each. A capability gap is not solved by a better process. An incentive misalignment is not solved by a new system.
 
 **Severity guidance:**
 - **High** — causes significant customer harm or distress, often leads to complaints or churn
@@ -116,9 +144,11 @@ Compile all points where ownership transfers between teams, systems, or channels
 
 For each handoff:
 
-| Handoff | From → To | Stage | Risk | Frequency | What can go wrong |
-|---|---|---|---|---|---|
-| [Description] | [Team/system → team/system] | [Stage] | High / Med / Low | Common / Occasional / Rare | [Specific failure scenario] |
+| Handoff | From → To | Stage | Risk | Frequency | Competing Metrics | What can go wrong |
+|---|---|---|---|---|---|---|
+| [Description] | [Team/system → team/system] | [Stage] | High / Med / Low | Common / Occasional / Rare | [Do the sending and receiving teams have different success metrics? If yes, name them — this is the root cause of most persistent handoff failures] | [Specific failure scenario] |
+
+**The competing metrics column is not optional.** Handoff failures are usually diagnosed as process or communication problems when the actual root cause is that the receiving team has no structural incentive to prioritize what arrives from the sending team. A team measured on throughput will deprioritize cases that require careful handling. A team measured on call deflection will resist cases that should be escalated. Name the metrics conflict explicitly — a process fix that doesn't address the underlying incentive misalignment will be undone within months.
 
 ---
 
@@ -143,6 +173,8 @@ Frame each as:
 **"Redesigning [backstage element or system] would [specific customer outcome] by enabling [specific frontstage change] — currently it's preventing this because [mechanism]."**
 
 **Order by customer impact, not by ease of implementation.** The temptation is to recommend what's easiest. Resist it. If the most impactful opportunity involves a 2-year system replacement, say so — then name what can be done in the interim.
+
+**Incentive architecture check:** Before finalizing the systemic design opportunities, ask: even if this backstage redesign is implemented perfectly, are the teams delivering it measured on things that would sustain the change? A redesigned handoff process between two teams with competing KPIs will revert to the old behavior within months. If any systemic opportunity requires sustained behavior change from teams with misaligned incentives, name the incentive change as a prerequisite — not a nice-to-have. A service design that doesn't touch the measurement architecture is a design that the org will route around.
 
 ---
 

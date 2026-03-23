@@ -21,10 +21,21 @@ Before analysing, establish what you're working with.
 Ask the user:
 - What company or organization is this for? What industry/sector?
 - What decision will this analysis inform? (e.g., "prioritizing CX investments," "writing a business case for the board," "scoping a transformation program")
-- What materials do you have? Please upload or paste everything available — any combination of:
-  - **Traditional business inputs:** financial summaries, NPS/VOC reports, org charts, strategy decks, operational data, board papers, investor reports
-  - **Digital & market signals:** website analytics reports, search trend data, competitive benchmarking studies, social listening exports, news monitoring summaries
-  - **Customer voice data:** review site analysis (Trustpilot, G2, App Store reviews), Reddit/community sentiment exports, complaint theme analysis — these surfaces real customer sentiment that formal VOC programs often don't capture
+**What to upload — the more of these you share, the more evidence-grounded the diagnostic will be:**
+
+| File type | Why it helps |
+|---|---|
+| **Annual reports / investor presentations** | Revenue trajectory, stated strategic priorities, market position claims |
+| **Board papers or executive strategy decks** | Actual strategic direction and the tensions leadership is managing |
+| **Financial summaries** (P&L, revenue by segment, cost trends) | Makes revenue and operational health ratings evidence-based rather than inferred |
+| **NPS / CSAT / CES reports** | Customer metrics trend with enough data to assess direction, not just current score |
+| **VOC reports or customer research summaries** | What customers are consistently saying — themes, not just scores |
+| **Org charts** | Leadership structure, CX function presence, and reporting lines |
+| **Operational dashboards or performance reports** | Cost-to-serve, resolution rates, capacity data, error rates |
+| **Competitor analysis or market research** | Market position relative to alternatives, not just absolute performance |
+| **Website analytics reports** | Digital channel health and self-serve capability maturity |
+| **Social listening or review site analysis** | Unfiltered real-world sentiment to compare against formal VOC |
+| **Employee engagement or NPS survey results** | Org capability and culture signals |
 - Are there any aspects of the business you already have a strong view on?
 - Who are your main competitors? Are any of them growing faster or winning customers from you? What do customers experience with them vs. with you?
 

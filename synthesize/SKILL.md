@@ -18,6 +18,19 @@ The output of this skill will be used to run workshops, brief leadership, write 
 
 Before synthesizing, establish what you're working with.
 
+**What to upload — synthesis is only as good as the evidence fed into it. Bring everything:**
+
+| File type | Why it helps |
+|---|---|
+| **KStack skill outputs** (/trend-scan, /biz-context, /scan-blockers, /journey-map, /service-map) | The primary inputs — structured outputs from other skills chain directly into synthesis |
+| **Customer research reports** (interview summaries, VOC, survey analysis) | The customer evidence layer — synthesis without customer data produces strategic recommendations, not CX insights |
+| **Business performance data** (NPS trends, churn data, financials, operational metrics) | The business pressure layer — connects customer experience gaps to business consequences |
+| **Stakeholder interview notes** | What leaders, managers, and frontline staff are saying — reveals internal tensions and competing priorities |
+| **Existing insight decks or research summaries** | Prior synthesis work to build from, challenge, or extend |
+| **Complaint analysis or contact reason data** | Evidence of where experience is actually breaking down, not just where surveys say it is |
+| **Workshop outputs** (sticky notes, affinity maps, HMW question lists) | Captures collective team knowledge from prior sessions |
+| **Competitor analysis or market research** | The external pressure context that shapes what the synthesis needs to recommend |
+
 Ask the user:
 - Which research outputs are you bringing into this synthesis? (Check which of the following exist: /trend-scan output, /biz-context output, /scan-blockers output, /journey-map output, /service-map output, plus any other research, interview notes, or analysis)
 - Please paste or upload all the inputs you want me to synthesize.
@@ -44,8 +57,10 @@ Cluster all raw findings from the inputs into **5-8 named themes**. A theme is a
 For each theme:
 - Give it a clear, memorable name that captures what's true — something a stakeholder would remember after the meeting
 - List the 3-6 most important pieces of evidence supporting this theme
-- Name the source(s) for each evidence point (e.g., "Journey map — billing dispute stage," "Blocker scan — technology fragmentation," "Trend scan — AI expectation gap")
+- Name the source(s) for each evidence point with specificity — not just "interviews" but which type of stakeholder, which journey stage, or which research context (e.g., "Customer interviews — churned users, 4 of 5 raised this," "Blocker scan — Org Structure category, confirmed by frontline and ops managers," "Journey map — billing dispute stage, emotion score 1.5")
+- Apply **evidence hierarchy**: note how many sources and which source types support this theme. A theme confirmed by customer interviews + operational data + frontline staff is more load-bearing than one that appears in only one source type
 - Note what's **surprising or non-obvious** about this theme — if it's something everyone already knew, it's not synthesis
+- **Flag inter-source contradictions:** if leadership interviews and customer interviews describe the same situation differently, name this explicitly. It is not a weakness in the synthesis — it is a finding. "Leadership describes the onboarding process as clear; customers consistently describe it as confusing" is a more actionable insight than either statement alone.
 
 ---
 

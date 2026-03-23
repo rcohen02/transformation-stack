@@ -18,6 +18,20 @@ The journey map you produce will be used in workshops, design sessions, and exec
 
 Before mapping, establish what you're working with.
 
+**What to upload — the more context you share, the more emotionally truthful the map:**
+
+| File type | Why it helps |
+|---|---|
+| **/persona-build output** | The anchor for all emotion scores and customer thoughts — map without it becomes a process diagram |
+| **Customer interview transcripts** | Direct quotes for the customer thought column; reveals the emotional register the map needs |
+| **Call recording summaries or contact centre notes** | Captures what customers say under stress — the most authentic source for troubled stages |
+| **Complaint data or contact reason reports** | Confirms which stages generate the most friction and what form it takes |
+| **NPS / CSAT verbatim comments** | Customer language for specific journey stages |
+| **Existing journey maps** (any format — PDF, Miro export, spreadsheet, JSON) | Starting point to build from rather than from scratch; also reveals what the org already knows |
+| **Session recordings or usability test notes** | Shows actual navigation behavior on digital touchpoints |
+| **Customer survey data with stage-specific questions** | Stage-level satisfaction data to calibrate emotion scores |
+| **Social listening or community exports** | How customers describe the experience to peers — often more candid than survey responses |
+
 Ask the user:
 - Who is the persona we're mapping for? (Paste the /persona-build output, or describe the customer type)
 - What is the trigger event that starts this journey? (The moment the customer first engages with this experience)

@@ -18,6 +18,20 @@ The output of this skill is a prioritized portfolio that a leadership team can a
 
 Before scoring, establish what you're working with.
 
+**What to upload — scoring quality depends on having enough context about each initiative and the organization's constraints:**
+
+| File type | Why it helps |
+|---|---|
+| **/synthesize output** | The recommended source of initiatives — already framed as HMW opportunities with evidence |
+| **/biz-case summaries** | Pre-built investment logic for individual initiatives — accelerates ROI and feasibility scoring |
+| **/biz-context output** | Strategic priorities and business health context needed to score strategic alignment accurately |
+| **/scan-blockers output** | Feeds directly into feasibility scoring — blockers map to the 4 readiness buckets |
+| **Workshop outputs** (sticky notes, initiative long-lists, voting results) | Raw ideation inputs that need to be converted to scoreable initiative descriptions |
+| **Budget or resource constraints document** | Makes investment magnitude and capacity scoring evidence-based |
+| **Technology roadmap or platform plans** | Critical for Technical Readiness scoring — planned investments change feasibility timelines |
+| **Organization design or capability assessment** | Informs Operational Readiness scoring — team capacity and change readiness |
+| **Regulatory or compliance calendar** | Informs Legal Readiness scoring — upcoming regulatory changes can create hard deadlines or blockers |
+
 Ask the user:
 - **Initiative list:** What are the initiatives, ideas, or opportunities to prioritize? Please list them — paste from /synthesize output, /biz-case summaries, workshop outputs, or describe them. Include enough description for me to understand what each one does and for whom.
 - **Strategic priorities:** What are the top 2-3 strategic priorities of the organization right now? (These will be the lens for "strategic alignment" scoring)

@@ -1,7 +1,7 @@
 ---
 name: biz-case
 description: |
-  Build an executive-ready business case for a CX initiative. Structures the case across seven sections: problem statement, solution hypothesis, target segment, value drivers, ROI logic, risk register, and implementation roadmap. Never fabricates numbers — marks every estimate as data-backed, benchmarked, or assumption. Use when preparing to seek investment or internal approval for a CX program, when a user mentions "board paper," "investment committee," "business case," "approval," or "ROI for CX." Trigger proactively when a user has completed research and synthesis and seems to be heading toward a funding conversation. Builds the strongest honest case — not the most optimistic one.
+  Build an executive-ready business case for a CX initiative. Frames the case using a Value Engineering structure (Objective → Problem → Solution → Outcome → Value Realization Metrics), then builds the full case across seven sections: problem statement, solution hypothesis, target segment, value drivers, ROI logic, risk register, and implementation roadmap. Never fabricates numbers — marks every estimate as data-backed, benchmarked, or assumption. Use when preparing to seek investment or internal approval for a CX program, when a user mentions "board paper," "investment committee," "business case," "approval," or "ROI for CX." Trigger proactively when a user has completed research and synthesis and seems to be heading toward a funding conversation. Builds the strongest honest case — not the most optimistic one.
 ---
 
 # Biz Case
@@ -27,6 +27,26 @@ Ask the user:
 - **Timeline:** What's the timeframe for benefits to materialize?
 
 Read all provided materials before proceeding.
+
+---
+
+## Step 0.5: Value Engineering Frame
+
+Before building the full case, construct the Value Engineering Frame — a one-slide version of the argument that gives executives the essential logic before they engage with the evidence. This frame is what a sponsor uses to explain the investment to a colleague in 90 seconds.
+
+Map the initiative across four quadrants:
+
+**Objective** — What enterprise strategy or goal does this serve? What is the organization asking CX to deliver against that objective?
+
+**Problem** — What customer pain points or operational failures are blocking that objective? What is specifically getting in the way?
+
+**Solution** — What capabilities does this initiative deliver? How do they directly resolve the problems identified?
+
+**Outcome** — What outcomes does the solution enable? Connect to the enterprise objective. Include both qualitative outcomes (what customers will experience differently) and quantitative outcomes (what metrics will move).
+
+**Value Realization Metrics** — Aligned to the outcomes: what specific metrics will the organization track to confirm value was actually realized? These are the KPIs the investment committee will check at the 12-month review. Name 3-5 specific, measurable indicators — not "improved NPS" but "NPS for the onboarding journey rises from +12 to +28 within 12 months of go-live."
+
+Present this frame as a structured summary (not prose paragraphs) before proceeding to the full case. It forces internal coherence: if you can't connect Objective → Problem → Solution → Outcome cleanly, the case has a logic gap that the full detail won't fix.
 
 ---
 
@@ -161,6 +181,29 @@ Do not list generic risks. Every risk should be specific to this initiative and 
 
 ---
 
+## Step 6.5: Value Realization Metrics
+
+Define the specific metrics that will confirm value was realized — not the projected benefits from the ROI model, but the measurable indicators that will be tracked post-launch to determine whether the investment is working.
+
+For each metric:
+
+| Metric | Baseline (current) | Target (post-initiative) | Timeframe | Who owns measurement |
+|---|---|---|---|---|
+| [e.g., First contact resolution rate] | [current %] | [target %] | [e.g., 12 months post-launch] | [e.g., Contact Centre Operations] |
+
+**What makes a good Value Realization Metric:**
+- Directly connected to an outcome named in Step 0.5 (not a proxy or activity measure)
+- Measurable before the initiative starts (so baseline exists)
+- Within the organization's control to influence (not purely market-driven)
+- Reviewable at a defined checkpoint (not "we'll know eventually")
+
+**Bad:** "Improved customer satisfaction" / "Better agent experience"
+**Good:** "NPS for post-claim interactions rises from -8 to +15 within 9 months of full rollout"
+
+Include 3-5 metrics. These become the success criteria for the post-implementation review — name them here so the investment committee knows in advance how success will be measured.
+
+---
+
 ## Step 7: Implementation Roadmap
 
 Structure delivery across three phases:
@@ -194,12 +237,14 @@ For each phase: name 3-5 key milestones, identify dependencies (what must happen
 
 **Full Business Case**
 
+0.5. Value Engineering Frame (Objective → Problem → Solution → Outcome → Value Realization Metrics)
 1. Problem Statement
 2. Solution Hypothesis
 3. Target Segment
 4. Value Drivers (table + narrative)
 5. ROI Logic (investment, value, payback, downside scenario)
 6. Risk Register (table)
+6.5. Value Realization Metrics (what will be tracked to confirm value was realized)
 7. Implementation Roadmap (phased, with milestones)
 
 **Appendix: Assumptions Register**

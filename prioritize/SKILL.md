@@ -1,7 +1,7 @@
 ---
 name: prioritize
 description: |
-  Prioritize a set of CX initiatives, ideas, or opportunity areas into an actionable portfolio. Scores each initiative across strategic alignment, customer impact, feasibility, and time-to-value, then builds a portfolio view with sequencing recommendation and explicit deprioritization rationale. Use when you have more initiatives than capacity and need to make a defensible, stakeholder-aligned portfolio decision. Trigger when a user asks "where should we start?", "which of these should we do?", "how do we sequence this?", or shares a list of ideas from a workshop or synthesis. Also trigger when a leadership team needs to align on what not to do. Makes explicit trade-offs — refuses to mark everything as high priority.
+  Prioritize a set of CX initiatives, ideas, or opportunity areas into an actionable strategic roadmap. Scores each initiative across strategic alignment, customer impact, a 4-bucket feasibility filter (Technical / Operational / Channel / Legal Readiness), and time-to-value. Outputs a three-phase roadmap: Phase 01 Value Realization (quick wins using existing capability), Phase 02 Strategic Enablers (foundational investments for scale), Phase 03 Growth Accelerators (high-impact transformation plays). Change Management is treated as a through-line across all phases. Use when you have more initiatives than capacity and need a defensible, stakeholder-aligned portfolio decision. Trigger when a user asks "where should we start?", "which of these should we do?", "how do we sequence this?", or shares a list of ideas from a workshop or synthesis. Makes explicit trade-offs — refuses to mark everything as high priority.
 ---
 
 # Prioritize
@@ -70,12 +70,23 @@ How meaningfully does this improve the experience for customers who matter most?
 - 1: No measurable customer experience impact
 
 **Dimension 3: Feasibility (weight: 25%)**
-How realistic is delivery given current organizational constraints?
-- 5: Can be delivered with existing capability, no major blockers, clear ownership
-- 4: Some complexity but manageable; blockers are known and addressable
-- 3: Meaningful delivery challenges; requires cross-functional alignment or new capability
-- 2: Significant blockers; structural, technology, or organizational constraints will slow delivery
-- 1: Currently not feasible without resolving a major blocker first
+Feasibility is assessed across four readiness buckets. Score each bucket separately, then derive a composite Feasibility score.
+
+| Readiness Bucket | What to assess | Score |
+|---|---|---|
+| **Technical Readiness** | Is the digital infrastructure — identity management, data architecture, systems integration — ready to support this initiative? Are the required platforms available, stable, and connectable? | Ready (3) / Partial (2) / Not Ready (1) |
+| **Operational Readiness** | Are internal teams culturally aligned, organizational incentives matched to the new goals, and is there labor capacity to deliver and sustain the change? | Ready (3) / Partial (2) / Not Ready (1) |
+| **Channel Readiness** | Can this initiative be delivered through the channels it requires? Are there partner, distribution, or market constraints (e.g., DTC vs. traditional channel conflicts) that affect delivery? | Ready (3) / Partial (2) / Not Ready (1) |
+| **Legal Readiness** | Are data privacy standards, regulatory requirements, warranty/service obligations, and compliance constraints resolved or clearly navigable for this initiative? | Ready (3) / Partial (2) / Not Ready (1) |
+
+**Composite Feasibility score (1-5):**
+- All 4 buckets Ready → 5
+- 3 Ready, 1 Partial → 4
+- Mix of Ready and Partial → 3
+- 1+ Not Ready (but addressable) → 2
+- 1+ Not Ready (structural blocker) → 1
+
+Include the 4-bucket breakdown in the scoring table. Do not hide the assessment behind a single number.
 
 **Dimension 4: Time-to-Value (weight: 15%)**
 How quickly will the benefit be realized once work begins?
@@ -87,7 +98,13 @@ How quickly will the benefit be realized once work begins?
 
 **Composite score = (Strategic × 0.25) + (Customer × 0.35) + (Feasibility × 0.25) + (Time-to-Value × 0.15)**
 
-Present the scoring table clearly, with all individual dimension scores and the composite.
+Present the scoring table in two parts:
+
+**Part A — Feasibility breakdown (4 buckets per initiative):**
+| Initiative | Technical Readiness | Operational Readiness | Channel Readiness | Legal Readiness | Composite Feasibility |
+
+**Part B — Full scoring table:**
+| Initiative | Strategic | Customer | Feasibility | Time-to-Value | Composite | Phase |
 
 ---
 
@@ -107,38 +124,48 @@ Wait for response and adjust scores before proceeding.
 
 ---
 
-## Step 3: Build the Portfolio View
+## Step 3: Build the Strategic Roadmap
 
-Assign each initiative to a portfolio quadrant:
+Assign each initiative to a phase based on its composite score and feasibility profile. This is the primary portfolio output — it tells a sequencing story that executives can present and delivery teams can plan against.
 
-**Quick Wins** (High composite score + Feasibility 4-5)
-High impact, high alignment, deliverable now. Start these first. They build confidence, demonstrate progress, and fund the case for bigger investments.
+**PHASE 01 — Value Realization**
+*High feasibility, medium-to-high impact*
+These are low-lift initiatives that can be executed rapidly using existing systems and teams. They deliver tangible value fast — reducing cost, freeing up time, or accelerating delivery. Quick wins build early momentum, create proof points, and generate savings to reinvest in longer-term transformation.
+→ Criteria: Composite score ≥ 3.0 AND Feasibility 4-5 (Technical + Operational both Ready or Partial-Ready)
 
-**Strategic Bets** (High composite score + Feasibility 1-3)
-High value but harder to deliver. These need investment, sequencing, and capability building. Plan these with a realistic delivery horizon — don't promise quick wins from strategic bets.
+**PHASE 02 — Strategic Enablers**
+*Medium feasibility, high impact*
+These initiatives lay the critical foundation for scale. They often involve cross-functional coordination, platform alignment, or operational model shifts. While they require more effort, they enable long-term efficiency, personalization, automation, and measurement maturity.
+→ Criteria: Composite score ≥ 3.5 AND Feasibility 2-4 (some readiness gaps but addressable)
 
-**Capability Builders** (Medium composite score + foundational for other initiatives)
-Not the highest immediate impact, but unlock higher-value initiatives. Worth doing if they unblock Strategic Bets.
+**PHASE 03 — Growth Accelerators**
+*High impact, lower feasibility due to scale, complexity, or readiness*
+These are larger, high-value transformation plays that require more investment, coordination, or technical depth. They build on the foundations laid in earlier phases and drive measurable growth, brand equity, and business contribution. Do not start these until Phase 01 and Phase 02 foundations are in place.
+→ Criteria: Composite score ≥ 4.0 AND Feasibility 1-3 (significant readiness investment required)
 
-**Deprioritize** (Low composite across dimensions, or blocked by unfixable constraints right now)
-Not wrong — just not now. Document the rationale so deprioritization doesn't feel arbitrary.
+**NOT IN PLAN (Deprioritized)**
+Not wrong — just not the right time. The specific condition that would bring each back into consideration is named explicitly.
 
-Present as a text-based 2×2 portfolio view:
+Present the roadmap as:
 
 ```
-HIGH COMPOSITE SCORE
-         │
-STRATEGIC│  QUICK WINS
-  BETS   │
-─────────┼──────────────────
-DEPRI-   │  CAPABILITY
-ORITIZE  │  BUILDERS
-         │
-        LOW              HIGH
-              FEASIBILITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PHASE 01              PHASE 02              PHASE 03
+Value Realization     Strategic Enablers    Growth Accelerators
+High feasibility      Med feasibility       Lower feasibility
+Med-high impact       High impact           High impact
+
+[Initiative A]        [Initiative C]        [Initiative E]
+[Initiative B]        [Initiative D]        [Initiative F]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ◄── Change Management (through-line) ──►
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
-List each initiative in its quadrant.
+For each phase, note: estimated start window, combined investment magnitude, and expected value signal.
+
+**Change Management through-line:** After placing initiatives in phases, name the change management intensity for each. Change management is not a Phase 01 activity — it runs across all phases and often determines whether Phase 02 and 03 initiatives actually land. Flag which initiatives carry the highest change management risk (cultural resistance, incentive misalignment, capability gap) and note this as a cross-cutting investment requirement.
 
 ---
 
@@ -177,8 +204,8 @@ Example: "Proactive complaint prediction model — While strategically valuable,
 **Section 1: Scoring Table**
 All initiatives with dimension scores and composite scores.
 
-**Section 2: Portfolio View**
-Text-based quadrant with initiatives placed. Brief description of each quadrant's strategic role.
+**Section 2: Strategic Roadmap**
+Three-phase roadmap (Value Realization / Strategic Enablers / Growth Accelerators) with initiatives placed, phase descriptions, and Change Management through-line.
 
 **Section 3: Sequencing Recommendation**
 Narrative connecting specific initiatives in time, with dependency logic.

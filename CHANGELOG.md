@@ -1,5 +1,14 @@
 # KStack Changelog
 
+## Post-Iteration 1 — 2026-03-23
+
+### workshop-prep
+
+- **Removed** — `/workshop-prep` skill and companion `activity-library.md` deleted from the project. Focus narrowed to strategic intelligence, customer understanding, synthesis, and activation (business case + prioritization).
+- `setup`, `CLAUDE.md`, and `README.md` updated to reflect 9-skill portfolio.
+
+---
+
 ## Iteration 1 — 2026-03-23
 
 ### Process

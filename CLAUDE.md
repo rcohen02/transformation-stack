@@ -16,7 +16,6 @@ PHASE 1: INTELLIGENCE          PHASE 2: CUSTOMER UNDERSTANDING
                       /synthesize
                           │
                     PHASE 4: ACTIVATION
-                      /workshop-prep
                       /biz-case
                       /prioritize
 ```
@@ -32,7 +31,6 @@ PHASE 1: INTELLIGENCE          PHASE 2: CUSTOMER UNDERSTANDING
 | `/journey-map` | Customer journey mapping | Full journey map with emotional arc + opportunities |
 | `/service-map` | Service blueprint | 5-layer blueprint with failure points |
 | `/synthesize` | Strategic synthesis | Insight clusters + tensions + HMW opportunities |
-| `/workshop-prep` | Workshop design | Full runsheet with agenda, activities, facilitation guide |
 | `/biz-case` | Business case building | Executive-ready 7-section business case |
 | `/prioritize` | Initiative prioritization | Scored portfolio with sequencing recommendation |
 
@@ -84,9 +82,6 @@ KStack/
 │   └── touchpoint-taxonomy.md
 ├── service-map/SKILL.md
 ├── synthesize/SKILL.md
-├── workshop-prep/
-│   ├── SKILL.md
-│   └── activity-library.md
 ├── biz-case/
 │   ├── SKILL.md
 │   └── value-driver-library.md

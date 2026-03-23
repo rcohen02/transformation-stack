@@ -1,5 +1,29 @@
 # KStack Changelog
 
+## Inspired Improvements (continued, 3) — 2026-03-23
+
+Inspired by n8n user interview analysis agent requirements document covering multi-interview synthesis methodology.
+
+### persona-build
+
+- **Learning Agenda:** Step 0 now asks for 3-5 specific questions the persona research must answer — focuses analysis on what the organization needs to decide, not just what the research contains
+- **Dominant Themes vs. Outliers:** When multiple interviews are provided, patterns are now explicitly distinguished by frequency. Outliers (1-2 interviews) are named separately, not dropped — an outlier may be a segment signal or the most strategically important finding
+- **Emergent subgroups:** If interview data suggests two distinct customer patterns, the skill now flags this before completing the persona rather than silently flattening variation into false consensus
+
+### synthesize
+
+- **Learning Agenda:** Step 0 now asks for the specific questions the synthesis must answer
+- **Between-group segment question:** Step 0 now asks whether distinct segments or stakeholder groups are present and whether analysis should be per-segment or cross-group
+- **Section 1 (Affinity Clusters):** Added impact classification per theme — High (blocks key task/shapes trust/core motivation/business outcome risk), Moderate (friction without blocking/influences attitudes/subgroup-specific), Low (cosmetic/individual preference/minimal business consequence)
+- **Section 1.5 (Outlier Analysis) — new:** Explicit section for findings that appeared rarely but warrant naming. For each: what it is, where it appeared, why it's worth flagging, and what follow-up would determine significance
+- **Section 1.75 (Between-Group Analysis) — new, conditional:** When multiple segments or stakeholder groups are in the data, explicitly surfaces shared patterns, divergences, and group-specific findings. Gap between how groups describe the same situation is often the highest-value insight
+
+### scan-blockers
+
+- **Severity guidance:** Expanded with business-outcome framing (High = blocks key task or threatens major business outcome; Medium = friction without blocking; Low = manageable within existing structure) and context-calibration note (severity is industry and program-stage dependent)
+
+---
+
 ## Inspired Improvements (continued, 2) — 2026-03-23
 
 ### All skills — What to Upload

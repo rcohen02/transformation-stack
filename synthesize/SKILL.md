@@ -35,7 +35,8 @@ Ask the user:
 - Which research outputs are you bringing into this synthesis? (Check which of the following exist: /trend-scan output, /biz-context output, /scan-blockers output, /journey-map output, /service-map output, plus any other research, interview notes, or analysis)
 - Please paste or upload all the inputs you want me to synthesize.
 - What will this synthesis be used for? (e.g., "run an ideation workshop," "write a board paper," "brief a design team," "prioritize initiatives")
-- Is there a specific CX challenge or strategic question this synthesis should answer?
+- **What is your Learning Agenda?** What specific questions must this synthesis answer? Not "what are the insights" — but: "What is driving churn in months 2-3?" or "Where does the gap between our positioning and the actual experience live?" A stated Learning Agenda focuses the synthesis on what the organization needs to decide next, not just what the research contains.
+- Are there distinct customer segments, personas, or stakeholder groups in the data? If yes, should themes be analyzed per segment or across all groups?
 
 Read all provided materials thoroughly before proceeding.
 
@@ -157,7 +158,16 @@ Refuse to open with "Our research shows..." or "Customers told us..." — start 
 ## Output Format
 
 **Section 1: Affinity Clusters**
-5-8 themes with name, evidence list, and source attribution.
+5-8 themes, each with name, evidence list, source attribution, evidence hierarchy (frequency + source type diversity), and impact classification:
+- **High impact** — blocks a key customer task or decision; strongly shapes trust or brand perception; represents a core motivation or barrier for a major segment; has clear implications for adoption, retention, or conversion
+- **Moderate impact** — introduces friction but doesn't prevent completion; influences attitudes without fundamentally shifting behavior; affects specific subgroups; manageable but real business implications
+- **Low impact** — minor or cosmetic; individual preference with limited broader signal; minimal business consequence
+
+**Section 1.5: Outlier Analysis**
+Findings that appeared rarely (1-2 sources) but warrant explicit naming. For each outlier: what it is, where it appeared, why it's worth flagging (segment signal, strategic edge case, potential early warning), and what follow-up would determine whether it's significant.
+
+**Section 1.75: Between-Group Analysis** *(include only if multiple segments, personas, or stakeholder groups are in the data)*
+Shared patterns across groups, divergences (where groups describe the same situation differently), and group-specific findings. The gap between how different groups experience or describe the same situation is often the highest-value strategic insight.
 
 **Section 2: Tension Map**
 3-5 tensions with both sides named, evidence cited, and explanation of why it's hard.

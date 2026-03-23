@@ -37,6 +37,7 @@ Before building, establish what you're working with.
 
 Ask the user:
 - Who is this persona? What customer segment, role, or type are we focusing on?
+- **What is your Learning Agenda?** List the 3-5 specific questions this persona research must answer. Not "understand our customers better" — but: "Why do customers abandon after the first billing cycle?" or "What does a first-time customer need to feel confident enough to proceed without calling?" A Learning Agenda focuses the analysis on what matters, rather than producing a comprehensive but unfocused persona. Everything in the output will be filtered through these questions.
 - What research do you have? Please upload or paste everything you have — any combination of:
   - **Client-provided audience research:** audience research reports, brand studies, segmentation decks, customer surveys, ICP documents, or any research files your client has already done on their audience. This is high-value — if it exists, share it.
   - **First-party qualitative:** interview transcripts, call recording summaries, usability test notes, complaint themes, support ticket analysis
@@ -54,7 +55,13 @@ Read all provided materials before proceeding. **Prioritize client-provided audi
 
 ## Step 1: Extract Jobs-to-be-Done
 
-**If multiple interview transcripts are provided:** Do not read all interviews as a single undifferentiated mass. Analyze each transcript individually first — extract the JTBD evidence from each person separately — then surface the cross-interview patterns. This matters because smoothing over individual interviews hides the variation that is itself diagnostic. If 5 of 6 customers describe a functional job one way and 1 describes it differently, that outlier is a segment signal, not noise.
+**If multiple interview transcripts are provided:** Do not read all interviews as a single undifferentiated mass. Analyze each transcript individually first — extract the JTBD evidence from each person separately — then surface the cross-interview patterns. This matters because smoothing over individual interviews hides the variation that is itself diagnostic.
+
+When surfacing patterns, distinguish:
+- **Dominant patterns** — themes, behaviors, or language that appeared in most interviews. These are the core of the persona.
+- **Outliers** — themes or quotes that appeared in only 1-2 interviews. Do not drop these. An outlier may be a segment signal (this person is a different type of customer), an edge case worth naming, or the most strategically important finding in the dataset. Name outliers explicitly, note their frequency, and flag whether they suggest an emergent subgroup.
+
+**Emergent subgroups:** If the interview data suggests the single persona concept is too blunt — if there are meaningful clusters of customers with systematically different behaviors, motivations, or anxieties — flag this before completing the persona. "The data suggests two distinct patterns: [description A] and [description B]. These may be separate personas rather than variation within one. Do you want me to build two personas, or synthesize into one with sub-variants noted?" Do not silently flatten genuine variation into a single persona and present it as consensus.
 
 **Quote attribution standard:** When citing interview evidence, use this format throughout:
 > "Quote text" — Source: [role/type of interviewee, e.g., "first-time customer," "churned user," "enterprise buyer"] — Context: [situation when they said it] — Reveals: [what JTBD, anxiety, or behavior pattern this surfaces]

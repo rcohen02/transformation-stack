@@ -75,9 +75,11 @@ Work systematically through every category in the taxonomy. For each blocker you
 | [Name] | [Category from taxonomy] | [Specific manifestation in this org] | High / Med / Low | [One sentence explaining why this severity, not a lower one] | Quick Win / Strategic / Structural / External Constraint |
 
 **Severity guidance:**
-- **High** — actively preventing CX progress or creating significant customer harm right now
-- **Med** — slowing CX progress or creating inconsistent experience
-- **Low** — a friction point but not a primary obstacle
+- **High** — actively preventing CX progress or creating significant customer harm right now; blocks a key task, decision, or goal; or represents a structural risk to a major business outcome (retention, adoption, revenue, trust)
+- **Med** — slowing CX progress or creating inconsistent experience; introduces real friction but doesn't prevent completion; affects specific stakeholder groups or specific stages rather than the whole program
+- **Low** — a friction point but not a primary obstacle; manageable within existing program structure; limited business consequence if unaddressed in the short term
+
+**Calibrate severity to context:** A blocker that is High severity in a growth-stage program may be Medium in a mature one. A blocker around data privacy is Low in most sectors and potentially Critical in healthcare or financial services. Use the organization's context, not a generic scale.
 
 **Addressability guidance:**
 - **Quick Win** — can be addressed within 3 months with existing resources and authority

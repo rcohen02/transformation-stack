@@ -21,6 +21,11 @@ Ask the user:
 - What is the CX challenge or opportunity this trend scan will inform? (e.g., "redesigning the onboarding journey," "justifying CX investment to the board," "identifying where to innovate in the next 3 years")
 - What timeframe matters most? Near-term (1-3 years), mid-term (3-5 years), or long-term (5-10 years)?
 - Are there any uploaded documents (analyst reports, strategy context, market research) I should read first?
+- Do you have any of the following real-world signal data? (Any of these significantly sharpen the trend implications beyond inference):
+  - **Search behavior data:** Google Trends exports, keyword research, search volume trends showing what customers are actually searching for and when
+  - **News monitoring data:** news mention reports, media analysis, competitor press coverage
+  - **Community/social listening data:** Reddit thread exports, forum discussions, review analysis, social sentiment reports showing what your audience is actually saying
+  - **Website or competitive benchmarking:** any analysis of how your site or competitors' sites perform
 - Are there any macro forces you're already tracking that I should make sure I cover?
 - Who are your 2-3 closest competitors? Have any of them made notable CX moves recently that you're watching?
 
@@ -41,7 +46,7 @@ Regulatory changes, government policy shifts, geopolitical instability, trade dy
 Macroeconomic conditions, consumer confidence, cost pressures, inflation/deflation dynamics, wealth distribution shifts, B2B budget constraints.
 
 **S — Social**
-Demographic shifts, behavioural changes, cultural values evolution, trust dynamics, community expectations, workforce changes.
+Demographic shifts, behavioural changes, cultural values evolution, trust dynamics, community expectations, workforce changes. **If community data is available:** what adjacent communities does the target audience participate in? What values appear consistently in peer discussions? Community affinity often reveals social forces that demographic research doesn't capture — an audience congregating in sustainability forums signals different expectations than the same demographic in status/luxury communities.
 
 **T — Technology**
 Platform shifts, AI/automation, digital infrastructure, data/privacy technology, channel evolution, device/interface changes.
@@ -68,6 +73,8 @@ For every signal identified, score it:
 **Relevance:** How directly does this force affect this company's customers, channels, or competitive position?
 **Timeframe:** When will this force materially impact the customer experience?
 **CX Disruption Potential:** 1 = minor friction, 5 = fundamentally changes how customers behave or what they expect.
+
+**Signal validation:** If external data is available (search trends, news mentions, community discussions), note whether the signal has external confirmation. A trend that is both analytically identified AND appearing in search volume spikes AND generating news coverage AND showing up in community discussions should be treated as higher urgency than one supported by analysis alone. When multiple independent data sources confirm a signal, flag it as **Multi-Source Confirmed** and weight it higher in the radar. When a signal scores high in analysis but has no detectable search or news footprint, flag as **Analyst-Led — validate with market signals.**
 
 **CX Disruption Potential anchors:**
 - **5** — This force is actively redefining what customers can get elsewhere, creating a benchmark gap that will reach this company's customers within 12–18 months. Customers are already experiencing it from adjacent industries.
@@ -102,6 +109,7 @@ For each elevated trend:
   - Names the specific customer behaviour or expectation this will change
   - Names the specific touchpoint or journey stage most affected
   - Identifies whether this creates a risk, an opportunity, or both for this company
+  - **Where known:** names whether a competitor is already moving on this trend — "Competitor X has launched [capability] against this trend; if unaddressed, this company will face a benchmark gap within [timeframe]." A trend that competitors are already acting on has a different urgency than one they're also ignoring.
 
 **Refuse to write generic implications.** "Customers will expect seamless digital experiences" is not an implication — it could apply to any company in any industry and therefore says nothing useful. "AI-powered self-service tools in adjacent industries are training customers to expect real-time resolution without human contact — this company's 48-hour email response model will increasingly feel broken at the specific moment of billing disputes" is an implication. The test: would this statement be equally true for a competitor in a different sector? If yes, rewrite it until it isn't.
 

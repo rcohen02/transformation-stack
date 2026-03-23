@@ -1,5 +1,36 @@
 # KStack Changelog
 
+## Inspired Improvements — 2026-03-23
+
+Analyzed production n8n workflows (web crawling, Google Trends, Reddit scraping, news monitoring, competitive benchmarking) as inspiration for grounding KStack skills in real-world data signals. No API keys, credentials, or implementation details were carried over — improvements are methodology only.
+
+### persona-build
+
+- **Step 0 intake expanded:** Now explicitly asks for client-provided audience research files (brand studies, segmentation decks, ICP documents, survey data — anything the client has already done on their audience). Also welcomes community/social data exports, search behavior data, and review site analysis alongside traditional qualitative research
+- **Emotional jobs:** When community or review data is available, grounds emotional jobs in actual customer language rather than inferred sentiment. Verbatim phrases from community sources tagged [COMMUNITY VERBATIM] — higher evidentiary weight than composite inferences
+- **Social jobs:** Added community affinity lens — what adjacent communities this audience participates in often reveals identity signals that demographic research misses
+- **Step 2 (Trigger Events):** Added timing/seasonality dimension — when community or search data is available, surfaces when trigger events peak, not just what they are
+- **Step 3 (Decision Factors):** Added switch reasons sourced from community/review data — "I switched because X" patterns are more reliable than survey-stated decision factors
+- **Step 4 (Channel Preferences):** Added Research Channels as a distinct dimension — where this persona researches before deciding (Reddit, review platforms, forums, peer networks) vs. where they transact. Company visibility in research channels is a distinct CX consideration from transactional channel design
+- **Persona card:** Added "WHERE THEY RESEARCH" section to the standard persona card output
+
+### trend-scan
+
+- **Step 0 intake expanded:** Now explicitly asks for search behavior data (Google Trends exports), news monitoring reports, community/social listening data, and competitive benchmarking as optional signal sources that sharpen implications beyond inference
+- **S dimension (PESTLE):** Added community affinity signal — what adjacent communities the target audience participates in, and what values appear in peer discussions
+- **Step 2 (Scoring):** Added Signal Validation concept — flags when a trend is Multi-Source Confirmed (analytical signal + search volume + news coverage + community discussion) vs. Analyst-Led (identified analytically but no detectable market signal footprint). Multi-Source Confirmed signals carry higher urgency
+- **Step 3 (Trend Radar):** CX implications now include competitor adoption status where known — a trend competitors are already acting on carries different urgency than one everyone is watching
+
+### biz-context
+
+- **Step 0 intake expanded:** Now explicitly welcomes digital and market signal data (website analytics, search trend exports, social listening reports, competitive benchmarking, review site analysis) alongside traditional business documents
+- **Domain 2 (Customer Metrics):** Added "Unfiltered Sentiment" sub-dimension — when community or review data is available, compares formal NPS/survey picture against real-world sentiment. Divergence between formal scores and unfiltered sentiment is itself a finding and flagged explicitly
+- **Domain 4 (Market Position):** Added "Digital Presence and Competitive Parity" — website clarity, self-service capability, and visibility in customer research channels as market position indicators. Added "Competitive News Velocity" — recent competitor announcements flagged as benchmark-shift signals
+- **Summary table:** Now includes a "Key Signal Source" column to surface the evidence basis for each domain health rating
+- **Step 2.5 (Cross-Domain Pattern Check):** Added three explicit named patterns: (1) divergence between formal metrics and unfiltered sentiment, (2) messaging-execution gap (brand positioning vs. operational reality), (3) multi-domain deterioration at growth stage
+
+---
+
 ## Post-Iteration 1 — 2026-03-23
 
 ### workshop-prep

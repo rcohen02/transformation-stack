@@ -21,7 +21,10 @@ Before analysing, establish what you're working with.
 Ask the user:
 - What company or organization is this for? What industry/sector?
 - What decision will this analysis inform? (e.g., "prioritizing CX investments," "writing a business case for the board," "scoping a transformation program")
-- What materials do you have? Please upload or paste: financial summaries, NPS/VOC reports, org charts, strategy decks, operational data, board papers, investor reports — anything relevant.
+- What materials do you have? Please upload or paste everything available — any combination of:
+  - **Traditional business inputs:** financial summaries, NPS/VOC reports, org charts, strategy decks, operational data, board papers, investor reports
+  - **Digital & market signals:** website analytics reports, search trend data, competitive benchmarking studies, social listening exports, news monitoring summaries
+  - **Customer voice data:** review site analysis (Trustpilot, G2, App Store reviews), Reddit/community sentiment exports, complaint theme analysis — these surfaces real customer sentiment that formal VOC programs often don't capture
 - Are there any aspects of the business you already have a strong view on?
 - Who are your main competitors? Are any of them growing faster or winning customers from you? What do customers experience with them vs. with you?
 
@@ -37,13 +40,13 @@ Read all provided materials thoroughly before proceeding.
 
 **Begin Section 1 with a five-row summary table:**
 
-| Domain | Health Rating | One-Line Summary |
-|---|---|---|
-| Revenue & Growth | [rating] | [one sentence] |
-| Customer Metrics | [rating] | [one sentence] |
-| Operational Health | [rating] | [one sentence] |
-| Market Position | [rating] | [one sentence] |
-| Organizational Capability | [rating] | [one sentence] |
+| Domain | Health Rating | One-Line Summary | Key Signal Source |
+|---|---|---|---|
+| Revenue & Growth | [rating] | [one sentence] | [Doc / Verbal / Unassessed] |
+| Customer Metrics | [rating] | [one sentence] | [Formal data / Unfiltered sentiment / Both / Unassessed] |
+| Operational Health | [rating] | [one sentence] | [Doc / Verbal / Unassessed] |
+| Market Position | [rating] | [one sentence] | [Doc / Digital benchmarking / Verbal / Unassessed] |
+| Organizational Capability | [rating] | [one sentence] | [Doc / Verbal / Unassessed] |
 
 Then provide full domain detail below.
 
@@ -69,6 +72,7 @@ Work through each domain systematically. For each domain:
 - Customer Lifetime Value (CLV) trend
 - Complaint volumes and resolution quality
 - Voice of Customer themes (what are customers consistently saying?)
+- **Unfiltered sentiment:** If community data, review site analysis, or social listening data is available, compare it to the formal NPS/survey picture. A company can have an adequate NPS while carrying a significant unresolved complaint pattern in public channels — the gap between formal scores and real-world sentiment is itself a finding. Note explicitly if formal metrics and unfiltered sentiment diverge, and flag which paints the more accurate operational picture.
 
 ### Domain 3: Operational Health
 - Cost-to-serve and efficiency trajectory
@@ -83,6 +87,8 @@ Work through each domain systematically. For each domain:
 - Brand perception and trust indicators
 - Channel mix vs. market and competitor norms
 - Key competitive threats (new entrants, disruptors, substitutes)
+- **Digital presence and competitive parity:** If website benchmarking, search trend data, or competitive analysis is available, assess whether the company's digital footprint reflects its market position. Does the website clearly communicate the value proposition? Are self-service capabilities present or absent vs. competitors? Is the company visible in the channels where its customers are actively researching? A company can be strong operationally and weak digitally — this is a market position risk, not just an ops problem.
+- **Competitive news velocity:** If any competitor has made a significant announcement, partnership, or product launch recently, flag it. Competitor actions that appear in news coverage often signal where the market is moving and how quickly the benchmark is shifting.
 
 ### Domain 5: Organizational Capability
 - Leadership alignment on CX as a priority
@@ -124,6 +130,14 @@ The specificity test: would this tension be true for a competitor in a different
 ## Step 2.5: Cross-Domain Pattern Check
 
 Before writing tensions, look for patterns that run across multiple domains simultaneously. If NPS, churn, and employee engagement are all deteriorating at the same time, that is a systemic signal — not three separate problems. Name it explicitly as a pattern before proceeding to tensions. Cross-domain patterns are usually the highest-leverage insight in the diagnostic and the most powerful input to a business case.
+
+**Three patterns worth explicitly checking for:**
+
+1. **Divergence between formal metrics and real-world sentiment** — NPS is adequate but community/review sentiment is negative. If formal scores and unfiltered customer voice diverge, the formal scores are likely being measured on the wrong population. This is a data validity problem, not a customer satisfaction win.
+
+2. **Messaging-execution gap** — The company positions itself as "customer-centric," "innovative," or "transparent" but operational metrics (cost-to-serve, complaint volumes, digital maturity) tell a different story. If the Market Position domain and the Operational Health domain are in conflict, name this explicitly. Customers experience the execution; they don't read the brand positioning.
+
+3. **Multi-domain deterioration at growth stage** — NPS declining + churn rising + employee engagement falling simultaneously during a growth push usually signals that growth is being pursued at the expense of the experience being sold. The customers being acquired are entering a system under strain. This compounds over time.
 
 ---
 

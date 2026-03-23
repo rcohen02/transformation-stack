@@ -20,11 +20,16 @@ Before building, establish what you're working with.
 
 Ask the user:
 - Who is this persona? What customer segment, role, or type are we focusing on?
-- What research do you have? Please upload or paste: interview transcripts, survey data, behavioral analytics, CRM segment profiles, VOC reports, call recordings summaries, complaint themes — anything available.
+- What research do you have? Please upload or paste everything you have — any combination of:
+  - **Client-provided audience research:** audience research reports, brand studies, segmentation decks, customer surveys, ICP documents, or any research files your client has already done on their audience. This is high-value — if it exists, share it.
+  - **First-party qualitative:** interview transcripts, call recording summaries, usability test notes, complaint themes, support ticket analysis
+  - **Survey & measurement data:** NPS verbatim comments, CSAT surveys, CRM behavioral profiles, cohort data
+  - **Community & social data:** Reddit thread exports, review site analysis (Trustpilot, G2, Amazon reviews), community forum discussions, social listening reports
+  - **Search & behavioral signals:** Google Trends exports showing what customers are searching, site analytics showing where they drop off, search query data
 - What will this persona be used for? (e.g., "journey mapping session," "workshop inputs," "design brief," "stakeholder alignment")
 - Are there things you already know about this customer that should anchor the persona?
 
-Read all provided materials before proceeding.
+Read all provided materials before proceeding. **Prioritize client-provided audience research and community/verbatim data — these sources surface actual customer language and behavior, which is more reliable than inferred demographic assumptions.**
 
 **If no research is provided:** Do not build a persona from general knowledge. Explain clearly: "To build a persona that's reliable enough to make decisions from, I need some research. I can work with as little as interview notes from 3-5 customers, complaint themes, or behavioral data. Without this, any claims I make would be assumptions — and assumptions baked into a persona get treated as facts during journey mapping and workshop sessions. Can you share any research, even rough notes? If you want to proceed without research, I'll tag every claim as [ASSUMED] and recommend validating the persona before using it for design decisions."
 
@@ -36,11 +41,11 @@ From the research materials, identify the three types of jobs this customer is t
 
 **Functional jobs:** The practical tasks and goals they're trying to get done. Be specific — not "manage their finances" but "know exactly how much I can spend this week without going overdrawn."
 
-**Emotional jobs:** How they want to feel in the process. Not "satisfied" but "in control," "respected," "not judged," "like I made the smart choice."
+**Emotional jobs:** How they want to feel in the process. Not "satisfied" but "in control," "respected," "not judged," "like I made the smart choice." **If community or social data is available (Reddit threads, reviews, forum discussions), ground emotional jobs in actual customer language — pull verbatim phrases that show how customers express these feelings in their own words, not filtered through surveys.**
 
-**Social jobs:** How they want to be perceived by others. What does using this product or service say about them to people they care about? Don't accept the most obvious reading — ask if there are competing social tensions (e.g., independence vs. family approval, speed vs. being seen as careful). Social jobs are often ambivalent.
+**Social jobs:** How they want to be perceived by others. What does using this product or service say about them to people they care about? Don't accept the most obvious reading — ask if there are competing social tensions (e.g., independence vs. family approval, speed vs. being seen as careful). Social jobs are often ambivalent. **If community affinity data is available, surface what other communities this audience participates in — it often reveals the identity they're trying to project (e.g., "they're not just a parent buying a stroller; they're in the sustainable living and minimalism communities, signaling those values with purchase decisions").**
 
-For each job: cite the evidence (quote, survey pattern, behavioral signal) that supports it.
+For each job: cite the evidence (quote, survey pattern, behavioral signal) that supports it. Tag verbatim community language as [COMMUNITY VERBATIM] — it carries more weight than inferred emotional language.
 
 ---
 
@@ -50,11 +55,15 @@ What situations or moments prompt this customer to engage with this product or s
 
 Identify 2-4 trigger events — the specific life circumstances, pain moments, or goal states that push them to seek out a solution. Be concrete: not "when they need help" but "when they've just received an unexpected bill and are embarrassed to call."
 
+**Timing dimension:** If search behavior data or community discussion data is available, surface the timing pattern. Trigger events are not just situational — they have seasonality. "When does this persona spike in search activity? When do community discussions peak? Is this a tax-season trigger, a life-stage trigger, a quarterly business planning trigger?" A trigger event with a timing pattern is significantly more actionable for CX design than an abstract life circumstance.
+
 ---
 
 ## Step 3: Decision Factors and Anxieties
 
 **Decision factors:** What drives their choices between options? Rank the top 3-4 most important factors for this persona specifically (not for customers in general).
+
+**Switch reasons:** If community or review data is available, include what pushed this persona to switch from a competitor — or to stay despite wanting to leave. "I switched because X" themes from real customers are more reliable than survey-stated decision factors, which often reflect post-rationalization rather than actual decision drivers. These belong in the ranked list, not in a footnote.
 
 **Anxieties:** What makes them hesitate, abandon a process, or avoid engaging? These are the fears and uncertainties they carry — often unspoken — that shape their behaviour. Name them specifically.
 
@@ -66,6 +75,10 @@ Identify 2-4 trigger events — the specific life circumstances, pain moments, o
 - Which channels do they prefer for which types of interactions? (Important: preferences differ by task type — they may prefer app for simple tasks but want human contact for complex ones)
 - What do they find frustrating about current digital experiences in this category?
 - **Critically:** Distinguish between observed channel behaviour and channel preference. If customers are calling multiple times during a process, that is often compensating behaviour driven by anxiety or broken digital experience — not a stated preference for phone. The channel switch itself is evidence about the emotional quality of the digital experience, not just channel appetite.
+
+**Research channels (distinct from interaction channels):** Where does this persona research before deciding? This is not the same as where they transact. Many personas research on Reddit, review platforms (Trustpilot, G2, Capterra), YouTube, or industry forums — and only land on the company's website after that research is complete. If community data is available, identify these research venues. A company that is present and trusted in its customers' research channels is in a fundamentally different position from one that only meets customers at the point of transaction.
+
+Name: where they research, what format they trust (peer reviews, expert content, community discussions), and what blind spots the company has in those channels.
 
 ---
 
@@ -155,6 +168,11 @@ CHANNEL PREFERENCES
 - Simple queries: [preferred channel]
 - Complex issues: [preferred channel]
 - Proactive communication: [preferred channel]
+
+WHERE THEY RESEARCH (before deciding)
+- [Platform or channel — e.g., Reddit r/[community], review sites, peer networks]
+- [What they trust — e.g., peer reviews, expert comparisons, community endorsement]
+- [Gap — e.g., "Company is invisible in their primary research channels"] [EVIDENCED/INFERRED/ASSUMED]
 
 UNMET NEEDS
 - "[Customer] needs [X] but currently [Y]"

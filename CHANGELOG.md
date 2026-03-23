@@ -30,7 +30,7 @@ Added web search and live data retrieval capabilities to three skills where publ
 
 ## v1.5 — Interview Synthesis (2026-03-23)
 
-Inspired by n8n user interview analysis agent requirements document covering multi-interview synthesis methodology.
+Inspired by production user interview analysis workflows covering multi-interview synthesis methodology.
 
 ### persona-build
 
@@ -115,7 +115,7 @@ Improved using two real journey map JSONs as inspiration: a DIY consumer journey
 
 ## v1.2 — Signal Grounding (2026-03-23)
 
-Analyzed production n8n workflows (web crawling, Google Trends, Reddit scraping, news monitoring, competitive benchmarking) as inspiration for grounding KStack skills in real-world data signals. No API keys, credentials, or implementation details were carried over — improvements are methodology only.
+Skills grounded in real-world data signals, inspired by production research workflows (web crawling, Google Trends, Reddit scraping, news monitoring, competitive benchmarking). Methodology improvements only — no API keys, credentials, or implementation details carried over.
 
 ### persona-build
 
